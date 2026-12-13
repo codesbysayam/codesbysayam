@@ -75,19 +75,31 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 
 <div align="center">
 
+<img src="./profile/academic-accent.svg" width="100%" alt="Animated academic profile accent" />
+
 <table width="100%">
 <thead>
 <tr>
-<th width="64%" align="left">🎓 EDUCATION &amp; ACADEMIC HISTORY</th>
-<th width="18%" align="center">📊 FIRST-YEAR CGPA</th>
-<th width="18%" align="center">🎯 GRADUATION</th>
+<th width="24%" align="left">🎓 QUALIFICATION</th>
+<th width="58%" align="left">ACADEMIC DETAILS</th>
+<th width="18%" align="center">🏅 RESULT</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td align="left" valign="top"><strong>HIGHER EDUCATION · KIIT UNIVERSITY</strong><br/><strong>Institution:</strong> Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar<br/><strong>Degree:</strong> B.Tech in Computer Science and Engineering (AI &amp; ML)<br/><strong>Status:</strong> Undergraduate (2nd Year, 4th Semester)<br/><br/><strong>CBSE CLASS 12 BOARD EXAMINATION · 2024–2025</strong><br/><strong>Overall Score:</strong> 86.2%<br/><strong>Stream:</strong> Science stream (includes Biology alongside Mathematics, Physics, and Chemistry; not PCM)<br/><strong>Subjects (6):</strong> English, Hindi, Mathematics, Physics, Biology, Chemistry<br/><br/><strong>CBSE CLASS 10 BOARD EXAMINATION · 2022–2023</strong><br/><strong>Overall Score:</strong> 92.6%<br/><strong>Subjects (6):</strong> English, Hindi, Science, Social Science, Mathematics, Information Technology<br/><strong>School:</strong> Aditya Birla Vani Bharati</td>
-<td align="center" valign="middle"><strong>9.06 / 10.0</strong></td>
-<td align="center" valign="middle"><strong>2029</strong></td>
+<td valign="top"><strong>B.Tech · CSE (AI &amp; ML)</strong><br/>KIIT University<br/><sub>2nd Year · 4th Semester</sub></td>
+<td valign="top"><strong>Institution:</strong> Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar<br/><strong>First-Year CGPA:</strong> 9.06 / 10.0<br/><strong>Expected Graduation:</strong> 2029</td>
+<td align="center" valign="middle"><strong>9.06 / 10</strong></td>
+</tr>
+<tr>
+<td valign="top"><strong>CBSE Class 12</strong><br/><sub>2024–2025</sub></td>
+<td valign="top"><strong>Stream:</strong> Science with Biology alongside Mathematics, Physics and Chemistry (not PCM)<br/><strong>Subjects (6):</strong> English, Hindi, Mathematics, Physics, Biology, Chemistry</td>
+<td align="center" valign="middle"><strong>86.2%</strong></td>
+</tr>
+<tr>
+<td valign="top"><strong>CBSE Class 10</strong><br/><sub>2022–2023</sub></td>
+<td valign="top"><strong>School:</strong> Aditya Birla Vani Bharati<br/><strong>Subjects (6):</strong> English, Hindi, Science, Social Science, Mathematics, Information Technology</td>
+<td align="center" valign="middle"><strong>92.6%</strong></td>
 </tr>
 </tbody>
 </table>
