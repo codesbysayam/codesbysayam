@@ -26,12 +26,20 @@
   <a href="mailto:sayammukherjee1506@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7dd3fc?style=flat-square&logo=gmail&logoColor=7dd3fc&labelColor=0a2a3a" alt="Email" /></a>
 </div>
 
+<div align="center">
+
+[ABOUT](#-who-i-am) &nbsp;·&nbsp; [PROJECTS](#-featured-projects) &nbsp;·&nbsp; [STACK](#️-tech-stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#-achievements--highlights) &nbsp;·&nbsp; [STATS](#-github-stats) &nbsp;·&nbsp; [CONNECT](#-lets-connect)
+
+</div>
+
 ---
 
 ## 🧑‍💻 Who I Am
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=7dd3fc&center=true&vCenter=true&repeat=true&width=780&height=45&lines=AI+%26+ML+Student+%7C+Builder+%7C+Problem+Solver;Turning+ideas+into+working+products;Exploring+Computer+Vision+%7C+GenAI+%7C+Full+Stack;Learning+fast.+Building+consistently.+Shipping+with+purpose." alt="Animated introduction" />
+
+*AI & ML student · Full-stack builder · Computer vision enthusiast*
+
 </div>
 
 <br/>
@@ -63,28 +71,17 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 
 <br clear="right"/>
 
+<div align="center">
+
+| 🎓 EDUCATION | 📈 CURRENT CGPA | 🎯 GRADUATION |
+|:---:|:---:|:---:|
+| B.Tech · KIIT University | **9.06** | **2029** |
+
+**AI / ML** &nbsp;·&nbsp; **Computer Vision** &nbsp;·&nbsp; **Full Stack Engineering** &nbsp;·&nbsp; **DSA**
+
+</div>
+
 > **Learn deeply. Build boldly. Break things. Fix them. Ship better.**
-
----
-
-## ⚡ About Me
-
-I'm **Sayam Mukherjee**, a B.Tech Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning** at KIIT University, graduating in 2029.
-
-I enjoy working at the intersection of **AI, software engineering and product development** — turning ideas into functional, user-focused digital products.
-
-### 🔭 Currently Exploring
-
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning & Deep Learning
-- 👁️ Computer Vision
-- 🌐 Full Stack Development
-- 🧩 Data Structures & Algorithms
-- 🚀 AI-powered SaaS Products
-- 📊 Data & Visualization
-- 💰 FinTech & Stock Market
-
-> **Don't just learn technology. Build something with it.**
 
 ---
 
@@ -110,7 +107,7 @@ A full-stack portfolio for presenting engineering projects, skills, credentials,
 
 <div align="center">
   <a href="https://github.com/codesbysayam/mausam_sih-26">
-    <img height="190" src="./profile/pin-mausam.svg" alt="MAUSAM GitHub project card" />
+    <img width="500" src="./profile/pin-mausam.svg" alt="MAUSAM GitHub project card" />
   </a>
 </div>
 
@@ -134,10 +131,9 @@ A coordinates-first atmospheric intelligence platform for India, bringing togeth
 
 <div align="center">
   <a href="https://github.com/codesbysayam/SightForge">
-    <img width="500" src="./profile/pin-sightforge.svg" alt="YOLOv8 Edge CV / SightForge GitHub project card" />
+    <img width="500" src="./profile/pin-sightforge.svg" alt="SightForge GitHub project card" />
   </a>
 </div>
-
 
 A real-time computer-vision platform with two runtime paths: browser-local detection using TensorFlow.js and COCO-SSD, plus an optional self-hosted Python backend for YOLOv8 person detection, YOLOv8-Pose and ByteTrack multi-object tracking.
 
@@ -162,7 +158,6 @@ A real-time computer-vision platform with two runtime paths: browser-local detec
   </a>
 </div>
 
-
 An interactive mechanistic laboratory for understanding recurrent memory and the Dragon Hatchling (BDH) architecture. It explores the trade-off between fixed-size recurrent state, bounded memory use, and interference or forgetting as information is compressed.
 
 **Focus:** `AI Research` · `Machine Learning` · `In-Context Learning` · `Recurrent Memory`
@@ -183,6 +178,8 @@ A human-governed multi-agent operations platform for Support, Finance, HR and Op
 
 **Focus:** `Multi-Agent AI` · `Workflow Orchestration` · `Human-in-the-Loop Governance` · [Live Demo](https://operonpro.vercel.app)
 
+---
+
 ### 🧠 [AXIOM — Autonomous Operations Control Plane](https://github.com/codesbysayam/AXIOM)
 
 <div align="center">
@@ -194,6 +191,8 @@ A human-governed multi-agent operations platform for Support, Finance, HR and Op
 An autonomous operations control plane for coordinating multi-step AI-agent workflows within explicit policy boundaries, human approval gates, failure recovery and verifiable audit records.
 
 **Stack:** `React 19` · `TypeScript 5` · `Vite 8` · `Tailwind CSS 4`
+
+---
 
 ### 🎨 [Inkloom — Specialized AI Logo Construction](https://github.com/codesbysayam/inkloom)
 
@@ -207,6 +206,8 @@ Inkloom is developing a construction-based logo workflow: brand analysis turns a
 
 **Status:** Early access is open; logo generation is not live yet. · [Visit inkloom.art](https://inkloom.art)
 
+---
+
 ### 🎓 [Campus Connect — College Event Management](https://github.com/codesbysayam/CAMPUSCONNECT_1273)
 
 <div align="center">
@@ -218,6 +219,8 @@ Inkloom is developing a construction-based logo workflow: brand analysis turns a
 A Next.js event-management app with student discovery, search and category filters, registration and cancellation flows, seat-capacity checks, and an organizer dashboard. The current implementation uses seeded in-memory data, which resets when the app/server restarts.
 
 **Stack:** `Next.js` · `TypeScript` · `CSS` · `Vitest` · `Vercel`
+
+---
 
 ### 💻 [Sayam Solves — LeetCode & DSA](https://github.com/codesbysayam/sayam-solves)
 
@@ -272,7 +275,7 @@ Technology, future trends, finance, psychology, motivation and perspective-chang
 
 ---
 
-## 🧠 Skill Matrix
+## 🧠 Technical Strengths
 
 | Domain | Technologies / Focus |
 |---|---|
@@ -350,7 +353,7 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Overview
 
 <div align="center">
   <img height="170" src="./profile/stats.svg" alt="GitHub Stats" />
@@ -366,11 +369,12 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Achievements
 
 <div align="center">
   <img src="./profile/trophy.svg" alt="GitHub Trophies" />
 </div>
+
 ---
 
 ## 📈 Contribution Graph
@@ -381,7 +385,7 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 
 ---
 
-## 🐍 Contributions Snake
+## 🐍 Contribution Snake
 
 <div align="center">
   <picture>
@@ -396,10 +400,10 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 ## 🎯 Current Focus
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=700&color=7dd3fc&center=true&vCenter=true&repeat=true&width=760&height=42&lines=Artificial+Intelligence+%E2%86%92+Machine+Learning;Computer+Vision+%E2%86%92+Edge+AI;Full+Stack+Development+%E2%86%92+Real+Products;DSA+%E2%86%92+Stronger+Problem+Solving;Research+%E2%86%92+Experiments+%E2%86%92+Working+Systems" alt="Animated current focus" />
-</div>
 
-<br/>
+**AI / ML** &nbsp;→&nbsp; **Computer Vision** &nbsp;→&nbsp; **Full-stack Products** &nbsp;→&nbsp; **DSA**
+
+</div>
 
 <table>
 <tr>
@@ -446,7 +450,7 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 
 </div>
 
-## 🌱 Learning & Building
+## 🔁 How I Build
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2200&pause=650&color=7dd3fc&center=true&vCenter=true&repeat=true&width=700&height=42&lines=Learn+%E2%86%92+Experiment+%E2%86%92+Build;Break+%E2%86%92+Debug+%E2%86%92+Improve;Test+%E2%86%92+Ship+%E2%86%92+Repeat" alt="Animated learning loop" />
