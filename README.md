@@ -77,7 +77,7 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 
 | 🎓 EDUCATION | 📈 CURRENT CGPA | 🎯 GRADUATION |
 |:---:|:---:|:---:|
-| B.Tech · KIIT University | **9.06** | **2029** |
+| **School:** Aditya Birla Vani Bharati<br/>**University:** KIIT University<br/>**Degree:** B.Tech CSE (AI & ML) | **9.06** | **2029** |
 
 **AI / ML** &nbsp;·&nbsp; **Computer Vision** &nbsp;·&nbsp; **Full Stack Engineering** &nbsp;·&nbsp; **DSA**
 
