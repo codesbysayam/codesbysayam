@@ -75,9 +75,9 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 
 <div align="center">
 
-| 🎓 EDUCATION | 📈 CURRENT CGPA | 🎯 GRADUATION |
+| 🎓 EDUCATION | 📊 FIRST-YEAR CGPA | 🎯 GRADUATION |
 |:---:|:---:|:---:|
-| **School:** Aditya Birla Vani Bharati<br/>**University:** KIIT University<br/>**Degree:** B.Tech CSE (AI & ML) | **9.06** | **2029** |
+| **School:** Aditya Birla Vani Bharati<br/>**University:** KIIT, Bhubaneswar<br/>**Degree:** B.Tech CSE (AI & ML)<br/>**Status:** 2nd Year · 4th Semester | **9.06 / 10** | **2029** |
 
 **AI / ML** &nbsp;·&nbsp; **Computer Vision** &nbsp;·&nbsp; **Full Stack Engineering** &nbsp;·&nbsp; **DSA**
 
@@ -384,16 +384,24 @@ Reached the **National-level finals / Top 15** in Toycathon 2021.
 ### 🏓 Table Tennis
 Started playing in 2013 · Represented district level in 2019 · Reached finals / Top 15 level in 2021.
 
-### 🎓 Academic Performance
+### 🎓 Academic Record
 
-| Qualification | Result |
-|---|---:|
-| Class 10 CBSE | **92.6%** |
-| Class 12 CBSE | **86.2%** |
-| Current CGPA | **9.06** |
-| Degree | **B.Tech CSE (AI & ML)** |
-| University | **KIIT University** |
-| Expected Graduation | **2029** |
+#### Higher Education — KIIT University
+- **Institution:** Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar
+- **Degree:** B.Tech in Computer Science and Engineering (AI & ML)
+- **Status:** Undergraduate · **2nd Year, 4th Semester**
+- **First-Year CGPA:** **9.06 / 10**
+- **Expected Graduation:** **2029**
+
+#### CBSE Class 12 — Science (2024–2025)
+- **Overall Score:** **86.2%**
+- **Stream:** Science — Mathematics, Physics, Chemistry and Biology
+- **Subjects (6):** English · Hindi · Mathematics · Physics · Biology · Chemistry
+
+#### CBSE Class 10 — (2022–2023)
+- **Overall Score:** **92.6%**
+- **School:** Aditya Birla Vani Bharati
+- **Subjects (6):** English · Hindi · Science · Social Science · Mathematics · Information Technology
 
 ### 🚀 Competitions & Events
 
