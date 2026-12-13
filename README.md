@@ -406,24 +406,26 @@ Reached the **National-level finals / Top 15** in Toycathon 2021.
 ### 🏓 Table Tennis
 Started playing in 2013 · Represented district level in 2019 · Reached finals / Top 15 level in 2021.
 
-### 🎓 Academic Record
+## 🎓 Academic Record
 
-#### Higher Education — KIIT University
+### 1. Higher Education — KIIT University
 - **Institution:** Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar
 - **Degree:** B.Tech in Computer Science and Engineering (AI & ML)
-- **Status:** Undergraduate · **2nd Year, 4th Semester**
-- **First-Year CGPA:** **9.06 / 10**
+- **Status:** Undergraduate (2nd Year, 4th Semester)
+- **First-Year CGPA:** **9.06 / 10.0**
 - **Expected Graduation:** **2029**
 
-#### CBSE Class 12 — Science (2024–2025)
+### 2. CBSE Class 12 Board Examination
+- **Session:** 2024–2025
 - **Overall Score:** **86.2%**
-- **Stream:** Science — Mathematics, Physics, Chemistry and Biology
-- **Subjects (6):** English · Hindi · Mathematics · Physics · Biology · Chemistry
+- **Stream:** Science stream (includes Biology alongside Mathematics, Physics, and Chemistry; not PCM)
+- **Subjects (6):** English, Hindi, Mathematics, Physics, Biology, Chemistry
 
-#### CBSE Class 10 — (2022–2023)
+### 3. CBSE Class 10 Board Examination
+- **Session:** 2022–2023
 - **Overall Score:** **92.6%**
+- **Subjects (6):** English, Hindi, Science, Social Science, Mathematics, Information Technology
 - **School:** Aditya Birla Vani Bharati
-- **Subjects (6):** English · Hindi · Science · Social Science · Mathematics · Information Technology
 
 ### 🚀 Competitions & Events
 
