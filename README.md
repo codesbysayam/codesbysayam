@@ -334,7 +334,7 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 |---|---:|
 | Class 10 CBSE | **92.6%** |
 | Class 12 CBSE | **86.2%** |
-| First Year Overall CGPA | **8.71** |
+| Current CGPA | **9.06** |
 | Degree | **B.Tech CSE (AI & ML)** |
 | University | **KIIT University** |
 | Expected Graduation | **2029** |
