@@ -78,28 +78,18 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 <table width="100%">
   <thead>
     <tr>
-      <th width="64%" align="left">🎓 EDUCATION &amp; ACADEMIC HISTORY</th>
+      <th width="64%" align="left">🎓 EDUCATION</th>
       <th width="18%" align="center">📊 FIRST-YEAR CGPA</th>
       <th width="18%" align="center">🎯 GRADUATION</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left" valign="top">
-        <strong>HIGHER EDUCATION · KIIT UNIVERSITY</strong><br/>
-        <strong>Institution:</strong> Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar<br/>
-        <strong>Degree:</strong> B.Tech in Computer Science and Engineering (AI &amp; ML)<br/>
-        <strong>Status:</strong> Undergraduate · 2nd Year, 4th Semester<br/><br/>
-
-        <strong>CBSE CLASS 12 BOARD EXAMINATION · 2024–2025</strong><br/>
-        <strong>Overall Score:</strong> 86.2%<br/>
-        <strong>Stream:</strong> Science with Biology alongside Mathematics, Physics and Chemistry (not PCM)<br/>
-        <strong>Subjects (6):</strong> English, Hindi, Mathematics, Physics, Biology, Chemistry<br/><br/>
-
-        <strong>CBSE CLASS 10 BOARD EXAMINATION · 2022–2023</strong><br/>
+      <td align="left" valign="middle">
         <strong>School:</strong> Aditya Birla Vani Bharati<br/>
-        <strong>Overall Score:</strong> 92.6%<br/>
-        <strong>Subjects (6):</strong> English, Hindi, Science, Social Science, Mathematics, Information Technology
+        <strong>University:</strong> KIIT, Bhubaneswar<br/>
+        <strong>Degree:</strong> B.Tech CSE (AI &amp; ML)<br/>
+        <strong>Status:</strong> 2nd Year · 4th Semester
       </td>
       <td align="center" valign="middle"><strong>9.06 / 10.0</strong></td>
       <td align="center" valign="middle"><strong>2029</strong></td>
@@ -110,6 +100,23 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 **AI / ML** &nbsp;·&nbsp; **Computer Vision** &nbsp;·&nbsp; **Full Stack Engineering** &nbsp;·&nbsp; **DSA**
 
 </div>
+
+<details>
+<summary><strong>View Previous Academic Records — CBSE Class 12 & Class 10</strong></summary>
+
+### CBSE Class 12 Board Examination · 2024–2025
+
+- **Overall Score:** 86.2%
+- **Stream:** Science with Biology alongside Mathematics, Physics and Chemistry (not PCM).
+- **Subjects (6):** English, Hindi, Mathematics, Physics, Biology, Chemistry.
+
+### CBSE Class 10 Board Examination · 2022–2023
+
+- **Overall Score:** 92.6%
+- **School:** Aditya Birla Vani Bharati.
+- **Subjects (6):** English, Hindi, Science, Social Science, Mathematics, Information Technology.
+
+</details>
 
 > **Learn deeply. Build boldly. Break things. Fix them. Ship better.**
 
