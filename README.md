@@ -59,7 +59,7 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 | 👁️ **Computer Vision** | Detection, tracking & Edge AI with YOLOv8 / PyTorch |
 | 🌐 **Full Stack** | Building complete, responsive and user-focused products |
 | 🧩 **DSA** | Stronger problem solving, algorithms & core CS fundamentals |
-| 🚀 **Product Building** | MAUSAM, MEMORY IN MOTION & other experimental builds |
+| 🚀 **Product Building** | Portfolio engineering, MAUSAM, SightForge, MEMORY IN MOTION & agentic systems |
 
 <br clear="right"/>
 
@@ -90,32 +90,47 @@ I enjoy working at the intersection of **AI, software engineering and product de
 
 ## 🚀 Featured Projects
 
-### 🌦️ MAUSAM — *Intelligent Weather & Environmental Platform*
+### 💻 [Personal Portfolio — Interactive Engineering Showcase](https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio)
+> React 19 · TypeScript · Express · GitHub telemetry · Portfolio systems
+
+<div align="center">
+  <a href="https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio">
+    <img width="500" src="./profile/pin-portfolio.svg" alt="Personal Portfolio project card" />
+  </a>
+</div>
+
+A full-stack portfolio for presenting engineering projects, skills, credentials, writing and developer activity. The current repository includes project case studies, a GitHub data pipeline, certificate and journal views, contact workflows, and a deterministic portfolio guide.
+
+**Stack:** `React 19` · `TypeScript 5.8` · `Vite 6` · `Tailwind CSS 4` · `GSAP` · `Three.js` · `Express 4` · `Firebase / Firestore` · [Live Website](https://www.sayammukherjee.in)
+
+---
+
+### 🌦️ MAUSAM — *Atmospheric Intelligence Platform*
 > Smart India Hackathon 2026 · Problem Statement **SIH26076** · Team **Algnite**
 
 <div align="center">
-  <a href="https://github.com/codesbysayam/mausam_sample">
+  <a href="https://github.com/codesbysayam/mausam_sih-26">
     <img height="190" src="./profile/pin-mausam.svg" alt="MAUSAM GitHub project card" />
   </a>
 </div>
 
-A comprehensive weather and environmental platform for health-conscious users, outdoor fitness enthusiasts, travelers, parents, agriculture, commuters and event planners.
+A coordinates-first atmospheric intelligence platform for India, bringing together weather observations, forecast models, severe-weather advisories, air quality, coastal conditions and agrometeorological information. Its design emphasizes source transparency and avoids presenting fabricated readings when upstream data is unavailable.
 
 | Layer | Technology |
 |---|---|
-| **Weather** | Weather information · Forecasting · IMD-oriented data |
-| **Environment** | AQI · Pollen · UV · Humidity · Soil Moisture |
-| **Astronomy & Outdoor** | Sunrise/Sunset · Best activity hours · Tide information |
-| **Maps & Data** | Interactive Maps · State/UT-wise data · Visualization |
-| **Reports & Models** | CSV/Excel Reports · WRF · GEFS · ECMWF concepts |
-| **Stack** | React · JavaScript · Tailwind CSS · Weather APIs · Vercel |
+| **Meteorology** | Weather observations · Forecasts · NWP model data · Doppler radar nowcasting |
+| **Environment & Safety** | CPCB air quality · UV · Humidity · NDMA/SACHET warnings · Agromet advisories |
+| **Coastal & Agriculture** | INCOIS ocean state · Tides · Soil moisture · Crop advisory intelligence |
+| **Maps & Data** | Coordinate-based queries · Interactive maps · Geospatial visualization |
+| **Data & Models** | Data provenance · Multi-tier caching · WRF / GEFS / ECMWF integrations |
+| **Stack** | React 19 · TypeScript 5.8 · Vite 6 · Tailwind CSS 4 · Express · PostgreSQL · Redis |
 
-🌐 **Code →** [github.com/codesbysayam/mausam](https://github.com/codesbysayam/mausam_sample)
+🌐 **Code →** [github.com/codesbysayam/mausam_sih-26](https://github.com/codesbysayam/mausam_sample)
 
 ---
 
-### 🤖 [YOLOv8 Edge CV — Real-Time Multi-Object Detection & Tracking](https://github.com/codesbysayam/SightForge)
-> Computer Vision · Deep Learning · Edge AI · [View Repository](https://github.com/codesbysayam/SightForge)
+### 👁️ [SightForge — Real-Time Computer Vision Platform](https://github.com/codesbysayam/SightForge)
+> Browser-local detection · Optional YOLOv8 / FastAPI backend · Multi-object tracking
 
 <div align="center">
   <a href="https://github.com/codesbysayam/SightForge">
@@ -124,49 +139,17 @@ A comprehensive weather and environmental platform for health-conscious users, o
 </div>
 
 
-A real-time computer vision pipeline focused on object detection and multi-object tracking using modern deep-learning technologies.
+A real-time computer-vision platform with two runtime paths: browser-local detection using TensorFlow.js and COCO-SSD, plus an optional self-hosted Python backend for YOLOv8 person detection, YOLOv8-Pose and ByteTrack multi-object tracking.
 
-| Layer | Technology |
+| Runtime | Technology |
 |---|---|
-| **Detection** | YOLOv8 |
-| **Deep Learning** | PyTorch |
-| **Vision** | OpenCV · Computer Vision |
-| **Tracking** | Multi-Object Tracking |
-| **Deployment Focus** | Edge AI |
+| **Browser-local mode** | TensorFlow.js · COCO-SSD · WebGL / CPU |
+| **Tracking** | Per-camera Greedy IoU Tracker |
+| **Optional backend** | FastAPI · Python · PyTorch · Ultralytics YOLOv8 |
+| **Pose & multi-object tracking** | YOLOv8-Pose · ByteTrack |
+| **Application** | Next.js 15 · TypeScript |
 
-**Core:** `YOLOv8` · `PyTorch` · `OpenCV` · `Object Detection` · `Tracking` · `Edge AI`
-
----
-
-### 🏋️ Fitness OS Pro — *Fitness & Wellness SaaS Platform*
-> Workouts · Nutrition · Progress · Subscriptions · Payments · Admin
-
-A comprehensive fitness ecosystem concept spanning mobile, web and administrative interfaces.
-
-| Layer | Technology |
-|---|---|
-| **Core** | Workout management · Fitness & nutrition · Progress tracking |
-| **Accounts** | User profiles · Subscription plans · Coupon codes |
-| **Payments** | Razorpay integration |
-| **Platforms** | Android · iOS · Responsive Web |
-| **Admin** | Administrative dashboard |
-
-**Stack:** `React` · `Node.js` · `MongoDB` · `Tailwind CSS` · `Razorpay`
-
----
-
-### 💰 Expense Analyzer — *Personal Finance Analysis*
-
-A finance-oriented application concept for analyzing expenses, understanding spending patterns and improving personal financial awareness.
-
-**Focus:** `Finance` · `Data Analysis` · `Visualization` · `Web Development`
-
----
-
-### 📊 Finance Tracker — *Personal Finance Management*
-A digital finance-management project focused on tracking financial activity, expenses and investments through a structured interface.
-
-**Focus:** `FinTech` · `Finance Management` · `Data Visualization` · `Web Development`
+**Core:** `Next.js` · `TensorFlow.js` · `COCO-SSD` · `FastAPI` · `YOLOv8` · `ByteTrack`
 
 ---
 
@@ -180,7 +163,7 @@ A digital finance-management project focused on tracking financial activity, exp
 </div>
 
 
-Explores how a fixed-size recurrent state can carry task-relevant information forward without token-by-token memory growth, while compression introduces **interference and forgetting**.
+An interactive mechanistic laboratory for understanding recurrent memory and the Dragon Hatchling (BDH) architecture. It explores the trade-off between fixed-size recurrent state, bounded memory use, and interference or forgetting as information is compressed.
 
 **Focus:** `AI Research` · `Machine Learning` · `In-Context Learning` · `Recurrent Memory`
 
@@ -208,11 +191,11 @@ A human-governed multi-agent operations platform for Support, Finance, HR and Op
   </a>
 </div>
 
-An AI-agent coordination concept with explicit policy checks, approval gates, failure recovery and auditable execution records.
+An autonomous operations control plane for coordinating multi-step AI-agent workflows within explicit policy boundaries, human approval gates, failure recovery and verifiable audit records.
 
-**Stack:** `React` · `TypeScript` · `Vite` · `Tailwind CSS`
+**Stack:** `React 19` · `TypeScript 5` · `Vite 8` · `Tailwind CSS 4`
 
-### 🎨 [Inkloom — AI-Assisted Logo Design Platform](https://github.com/codesbysayam/inkloom)
+### 🎨 [Inkloom — Specialized AI Logo Construction](https://github.com/codesbysayam/inkloom)
 
 <div align="center">
   <a href="https://github.com/codesbysayam/inkloom">
@@ -220,23 +203,11 @@ An AI-agent coordination concept with explicit policy checks, approval gates, fa
   </a>
 </div>
 
-A platform exploring specialized AI models for logo construction, including brand analysis, typography, geometric symbol construction and composition.
+Inkloom is developing a construction-based logo workflow: brand analysis turns a business brief into design constraints, typography and symbol models construct the mark, and a composition engine defines lockups and clear-space rules.
 
-**Status:** Early access platform; logo generation is not live yet. · [Visit inkloom.art](https://inkloom.art)
+**Status:** Early access is open; logo generation is not live yet. · [Visit inkloom.art](https://inkloom.art)
 
-### 🌐 [Personal Portfolio](https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio)
-
-<div align="center">
-  <a href="https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio">
-    <img width="500" src="./profile/pin-portfolio.svg" alt="Personal Portfolio project card" />
-  </a>
-</div>
-
-A responsive portfolio and engineering showcase built with React, TypeScript, Tailwind CSS, Vite and an Express backend.
-
-**Stack:** `React` · `TypeScript` · `Tailwind CSS` · `Vite` · `Express` · [Live Website](https://www.sayammukherjee.in)
-
-### 🎓 [Campus Connect](https://github.com/codesbysayam/CAMPUSCONNECT_1273)
+### 🎓 [Campus Connect — College Event Management](https://github.com/codesbysayam/CAMPUSCONNECT_1273)
 
 <div align="center">
   <a href="https://github.com/codesbysayam/CAMPUSCONNECT_1273">
@@ -244,9 +215,9 @@ A responsive portfolio and engineering showcase built with React, TypeScript, Ta
   </a>
 </div>
 
-A campus event-management application where students can discover events and manage registrations, while organizers create and manage events through a dashboard.
+A Next.js event-management app with student discovery, search and category filters, registration and cancellation flows, seat-capacity checks, and an organizer dashboard. The current implementation uses seeded in-memory data, which resets when the app/server restarts.
 
-**Stack:** `Next.js` · `TypeScript` · `Vitest` · `Vercel`
+**Stack:** `Next.js` · `TypeScript` · `CSS` · `Vitest` · `Vercel`
 
 ### 💻 [Sayam Solves — LeetCode & DSA](https://github.com/codesbysayam/sayam-solves)
 
@@ -363,7 +334,7 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 |---|---:|
 | Class 10 CBSE | **92.6%** |
 | Class 12 CBSE | **86.2%** |
-| First Year Overall CGPA | **9.06** |
+| First Year Overall CGPA | **8.71** |
 | Degree | **B.Tech CSE (AI & ML)** |
 | University | **KIIT University** |
 | Expected Graduation | **2029** |
@@ -471,7 +442,7 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 
 <div align="center">
 
-**MAUSAM** · **MEMORY IN MOTION** · **YOLOv8 Edge CV**
+**Portfolio Engineering** · **MAUSAM** · **SightForge** · **MEMORY IN MOTION** · **AXIOM**
 
 </div>
 
