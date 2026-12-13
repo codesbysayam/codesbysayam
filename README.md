@@ -368,7 +368,7 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 <div align="center">
   <img height="170" src="./profile/stats.svg" alt="GitHub Stats" />
   &nbsp;
-  <img height="170" src="./profile/top-langs.svg" alt="Top Languages" />
+  <img width="500" src="./profile/top-langs.svg" alt="Most used programming languages" />
 </div>
 
 <br/>
