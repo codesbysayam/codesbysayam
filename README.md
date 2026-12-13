@@ -80,26 +80,22 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 <table width="100%">
 <thead>
 <tr>
-<th width="24%" align="left">🎓 QUALIFICATION</th>
-<th width="58%" align="left">ACADEMIC DETAILS</th>
-<th width="18%" align="center">🏅 RESULT</th>
+<th width="27%" align="left">🎓 QUALIFICATION</th>
+<th width="73%" align="left">ACADEMIC DETAILS</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td valign="top"><strong>B.Tech · CSE (AI &amp; ML)</strong><br/>KIIT University<br/><sub>2nd Year · 4th Semester</sub></td>
 <td valign="top"><strong>Institution:</strong> Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar<br/><strong>First-Year CGPA:</strong> 9.06 / 10.0<br/><strong>Expected Graduation:</strong> 2029</td>
-<td align="center" valign="middle"><strong>9.06 / 10</strong></td>
 </tr>
 <tr>
 <td valign="top"><strong>CBSE Class 12</strong><br/><sub>2024–2025</sub></td>
-<td valign="top"><strong>Stream:</strong> Science with Biology alongside Mathematics, Physics and Chemistry (not PCM)<br/><strong>Subjects (6):</strong> English, Hindi, Mathematics, Physics, Biology, Chemistry</td>
-<td align="center" valign="middle"><strong>86.2%</strong></td>
+<td valign="top"><strong>Overall Score:</strong> 86.2%<br/><strong>Stream:</strong> Science with Biology alongside Mathematics, Physics and Chemistry (not PCM)<br/><strong>Subjects (6):</strong> English, Hindi, Mathematics, Physics, Biology, Chemistry</td>
 </tr>
 <tr>
 <td valign="top"><strong>CBSE Class 10</strong><br/><sub>2022–2023</sub></td>
-<td valign="top"><strong>School:</strong> Aditya Birla Vani Bharati<br/><strong>Subjects (6):</strong> English, Hindi, Science, Social Science, Mathematics, Information Technology</td>
-<td align="center" valign="middle"><strong>92.6%</strong></td>
+<td valign="top"><strong>Overall Score:</strong> 92.6%<br/><strong>School:</strong> Aditya Birla Vani Bharati<br/><strong>Subjects (6):</strong> English, Hindi, Science, Social Science, Mathematics, Information Technology</td>
 </tr>
 </tbody>
 </table>
