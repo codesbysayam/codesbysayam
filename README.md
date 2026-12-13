@@ -97,6 +97,7 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
   <a href="https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Personal Portfolio source code" /></a>
   <a href="https://www.sayammukherjee.in"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open Personal Portfolio live demo" /></a>
 </div>
+
 > React 19 · TypeScript · Express · GitHub telemetry · Portfolio systems
 
 <div align="center">
@@ -147,6 +148,7 @@ A coordinates-first atmospheric intelligence platform for India, bringing togeth
   <a href="https://github.com/codesbysayam/SightForge"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View SightForge source code" /></a>
   <a href="https://sightforge-yolov8.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open SightForge live demo" /></a>
 </div>
+
 > Browser-local detection · Optional YOLOv8 / FastAPI backend · Multi-object tracking
 
 <div align="center">
@@ -175,6 +177,7 @@ A real-time computer-vision platform with two runtime paths: browser-local detec
   <a href="https://github.com/codesbysayam/Memory-in-Motion"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View MEMORY IN MOTION source code" /></a>
   <a href="https://memoryinmotion.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open MEMORY IN MOTION live demo" /></a>
 </div>
+
 > DataForge 2026 · KDAG, IIT Kharagpur · Pathway: **Explain the Frontier** · **Finalist**
 
 <div align="center">
