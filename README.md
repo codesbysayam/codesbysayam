@@ -75,9 +75,27 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 
 <div align="center">
 
-| 🎓 EDUCATION | 📊 FIRST-YEAR CGPA | 🎯 GRADUATION |
-|:---:|:---:|:---:|
-| **School:** Aditya Birla Vani Bharati<br/>**University:** KIIT, Bhubaneswar<br/>**Degree:** B.Tech CSE (AI & ML)<br/>**Status:** 2nd Year · 4th Semester | **9.06 / 10** | **2029** |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="52%" align="left">🎓 EDUCATION</th>
+      <th width="24%" align="center">📊 FIRST-YEAR CGPA</th>
+      <th width="24%" align="center">🎯 GRADUATION</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left" valign="middle">
+        <strong>School</strong><br/>Aditya Birla Vani Bharati<br/><br/>
+        <strong>University</strong><br/>Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar<br/><br/>
+        <strong>Degree</strong><br/>B.Tech · Computer Science & Engineering (AI &amp; ML)<br/><br/>
+        <strong>Current Status</strong><br/>2nd Year · 4th Semester
+      </td>
+      <td align="center" valign="middle"><strong>9.06 / 10</strong></td>
+      <td align="center" valign="middle"><strong>2029</strong></td>
+    </tr>
+  </tbody>
+</table>
 
 **AI / ML** &nbsp;·&nbsp; **Computer Vision** &nbsp;·&nbsp; **Full Stack Engineering** &nbsp;·&nbsp; **DSA**
 
