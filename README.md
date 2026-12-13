@@ -125,7 +125,7 @@ A coordinates-first atmospheric intelligence platform for India, bringing togeth
 | **Data & Models** | Data provenance · Multi-tier caching · WRF / GEFS / ECMWF integrations |
 | **Stack** | React 19 · TypeScript 5.8 · Vite 6 · Tailwind CSS 4 · Express · PostgreSQL · Redis |
 
-🌐 **Code →** [github.com/codesbysayam/mausam_sih-26](https://github.com/codesbysayam/mausam_sample)
+🌐 **Code →** [github.com/codesbysayam/mausam_sih-26](https://github.com/codesbysayam/mausam_sih-26)
 
 ---
 
@@ -238,8 +238,8 @@ A growing archive of LeetCode solutions focused on algorithmic thinking, consist
 ### Technical AZ
 Technology, coding, AI and developer-focused content.
 
-### Daily Decipher
-Travel, culture, adventure, facts and sports content.
+### Daily Decipher — Archived
+Previously used for short-form knowledge and entertainment content.
 
 ### Obsidian Optics
 Technology, future trends, finance, psychology, motivation and perspective-changing facts.
@@ -249,13 +249,13 @@ Technology, future trends, finance, psychology, motivation and perspective-chang
 ## 🛠️ Tech Stack
 
 ### Languages
-<p><img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Languages" /></p>
+<p><img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css&theme=dark" alt="Languages" /></p>
 
 ### Frontend
-<p><img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,figma&theme=dark" alt="Frontend" /></p>
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,bootstrap,tailwind,figma&theme=dark" alt="Frontend" /></p>
 
 ### Backend & Database
-<p><img src="https://skillicons.dev/icons?i=nodejs,mongodb&theme=dark" alt="Backend and database" /></p>
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,redis&theme=dark" alt="Backend and database" /></p>
 
 ### AI / ML / Computer Vision
 <p>
@@ -279,12 +279,12 @@ Technology, future trends, finance, psychology, motivation and perspective-chang
 | 🤖 AI | Artificial Intelligence · Generative AI |
 | 🧠 ML | Machine Learning · Deep Learning |
 | 👁️ Computer Vision | YOLOv8 · PyTorch · OpenCV · Object Detection |
-| 💻 Development | Full Stack · Web Development |
+| 💻 Development | React · Next.js · TypeScript · Full Stack Web Development |
 | 🎨 Frontend | React · Bootstrap · Tailwind CSS |
-| ⚙️ Backend | Node.js · MongoDB |
+| ⚙️ Backend & Data | Node.js · Express · MongoDB · PostgreSQL · Firebase / Firestore · Redis · SQL |
 | 🧩 DSA | Data Structures & Algorithms |
 | 🎨 Design | Figma · Canva |
-| 🔧 Tools | Git · GitHub · VS Code · Vercel |
+| 🔧 Tools | Git · GitHub · VS Code · Vercel · Firebase tooling |
 | 📊 Finance | Stock Market · FinTech |
 
 ---
