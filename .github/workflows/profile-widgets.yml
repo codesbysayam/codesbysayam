@@ -35,7 +35,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=bae6fd&bg_color=0d1117
+          options: username=${{ github.repository_owner }}&layout=compact&card_width=500&langs_count=8&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=bae6fd&bg_color=0d1117
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
