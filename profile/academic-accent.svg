@@ -1,42 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-label="Animated academic journey from school to university">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101b2a"/>
-      <stop offset=".55" stop-color="#0d1724"/>
-      <stop offset="1" stop-color="#102638"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#7dd3fc"/>
-      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/>
-      <stop offset=".45" stop-color="#7dd3fc" stop-opacity=".05"/>
-      <stop offset=".52" stop-color="#bae6fd" stop-opacity=".28"/>
-      <stop offset=".6" stop-color="#7dd3fc" stop-opacity=".05"/>
-      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="998" height="110" rx="13" fill="url(#bg)" stroke="#29465a" stroke-width="1.5"/>
-  <rect x="2" y="2" width="996" height="108" rx="12" fill="url(#sweep)">
-    <animate attributeName="x" values="-700;700" dur="6s" repeatCount="indefinite"/>
-  </rect>
-  <text x="28" y="35" fill="#7dd3fc" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">ACADEMIC JOURNEY</text>
-  <path d="M30 69 H970" stroke="#24394b" stroke-width="3" stroke-linecap="round"/>
-  <path d="M30 69 H970" stroke="url(#glow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="160 780">
-    <animate attributeName="stroke-dashoffset" from="940" to="0" dur="4.8s" repeatCount="indefinite"/>
-  </path>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <circle cx="95" cy="69" r="9" fill="#0d1724" stroke="#7dd3fc" stroke-width="2"/>
-    <circle cx="95" cy="69" r="3.5" fill="#7dd3fc"><animate attributeName="r" values="3;5;3" dur="2s" repeatCount="indefinite"/></circle>
-    <text x="116" y="74" fill="#e0f2fe" font-size="15" font-weight="600">CLASS 10</text>
-    <circle cx="420" cy="69" r="9" fill="#0d1724" stroke="#7dd3fc" stroke-width="2"/>
-    <circle cx="420" cy="69" r="3.5" fill="#7dd3fc"><animate attributeName="r" values="3;5;3" dur="2.4s" repeatCount="indefinite"/></circle>
-    <text x="441" y="74" fill="#e0f2fe" font-size="15" font-weight="600">CLASS 12</text>
-    <circle cx="745" cy="69" r="9" fill="#0d1724" stroke="#7dd3fc" stroke-width="2"/>
-    <circle cx="745" cy="69" r="3.5" fill="#7dd3fc"><animate attributeName="r" values="3;5;3" dur="2.8s" repeatCount="indefinite"/></circle>
-    <text x="766" y="74" fill="#e0f2fe" font-size="15" font-weight="600">KIIT UNIVERSITY</text>
-  </g>
-  <text x="970" y="35" text-anchor="end" fill="#93c5fd" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.5">LEARN · GROW · BUILD</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Academic profile showing KIIT undergraduate education, CBSE Class 12 and Class 10 results">
+<defs>
+ <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1723"/><stop offset=".55" stop-color="#101b29"/><stop offset="1" stop-color="#0b1520"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a5f3fc"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#fde68a"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#a7f3d0"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect x="1" y="1" width="998" height="488" rx="18" fill="url(#canvas)" stroke="#29465a" stroke-width="1.5"/>
+<text x="30" y="39" fill="#7dd3fc" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">ACADEMIC PROFILE</text>
+<text x="970" y="39" text-anchor="end" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.4">LEARN · GROW · BUILD</text>
+<path d="M30 55 H970" stroke="#24394b" stroke-width="1"/>
+<path d="M30 55 H970" stroke="url(#cyan)" stroke-width="2" stroke-dasharray="110 830"><animate attributeName="stroke-dashoffset" from="940" to="0" dur="5s" repeatCount="indefinite"/></path>
+<!-- Undergraduate -->
+<rect x="22" y="72" width="956" height="116" rx="13" fill="#101f2d" stroke="#28516a"/>
+<rect x="22" y="72" width="5" height="116" rx="2" fill="url(#cyan)"/>
+<circle cx="54" cy="103" r="15" fill="#12384c"/><text x="54" y="109" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">01</text>
+<text x="82" y="106" fill="#e0f2fe" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">UNDERGRADUATE · B.TECH CSE (AI &amp; ML)</text>
+<text x="82" y="132" fill="#a9c2d5" font-family="Segoe UI,Arial,sans-serif" font-size="15">Kalinga Institute of Industrial Technology (KIIT) · Bhubaneswar</text>
+<text x="82" y="160" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="15"><tspan font-weight="700" fill="#7dd3fc">CURRENT STANDING</tspan><tspan>  2nd Year · 4th Semester</tspan><tspan dx="26" font-weight="700" fill="#7dd3fc">GRADUATION</tspan><tspan>  2029</tspan></text>
+<rect x="790" y="91" width="164" height="77" rx="10" fill="#0b2a3b" stroke="#28617b"/>
+<text x="872" y="113" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">FIRST-YEAR CGPA</text>
+<text x="872" y="145" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">9.06<tspan font-size="13" fill="#9fb8c9"> / 10</tspan></text>
+<!-- Class 12 -->
+<rect x="22" y="202" width="956" height="132" rx="13" fill="#111d2a" stroke="#39495a"/>
+<rect x="22" y="202" width="5" height="132" rx="2" fill="url(#gold)"/>
+<circle cx="54" cy="233" r="15" fill="#3a2c16"/><text x="54" y="239" text-anchor="middle" fill="#fde68a" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">02</text>
+<text x="82" y="236" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">CBSE CLASS 12</text>
+<text x="955" y="235" text-anchor="end" fill="#fcd34d" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">2024–2025</text>
+<rect x="82" y="251" width="132" height="24" rx="12" fill="#302713"/><text x="148" y="267" text-anchor="middle" fill="#fcd34d" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">SCIENCE · BIOLOGY</text>
+<text x="82" y="299" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="15">Biology alongside Mathematics, Physics and Chemistry · <tspan fill="#fcd34d" font-weight="700">Not PCM</tspan></text>
+<text x="82" y="320" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="13">English · Hindi · Mathematics · Physics · Biology · Chemistry</text>
+<rect x="820" y="263" width="134" height="49" rx="9" fill="#332912" stroke="#806324"/>
+<text x="887" y="280" text-anchor="middle" fill="#fcd34d" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">BOARD SCORE</text>
+<text x="887" y="300" text-anchor="middle" fill="#fff7d6" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">86.2%</text>
+<!-- Class 10 -->
+<rect x="22" y="348" width="956" height="120" rx="13" fill="#101f26" stroke="#315b50"/>
+<rect x="22" y="348" width="5" height="120" rx="2" fill="url(#green)"/>
+<circle cx="54" cy="379" r="15" fill="#12372d"/><text x="54" y="385" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">03</text>
+<text x="82" y="382" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">CBSE CLASS 10</text>
+<text x="955" y="381" text-anchor="end" fill="#86efac" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">2022–2023</text>
+<text x="82" y="411" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="14">Aditya Birla Vani Bharati</text>
+<text x="82" y="443" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="13">English · Hindi · Science · Social Science · Mathematics · Information Technology</text>
+<rect x="820" y="402" width="134" height="49" rx="9" fill="#12352c" stroke="#39735c"/>
+<text x="887" y="419" text-anchor="middle" fill="#86efac" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">BOARD SCORE</text>
+<text x="887" y="439" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">92.6%</text>
+<!-- animated soft sweep -->
+<rect x="22" y="72" width="956" height="396" rx="13" fill="none" stroke="url(#cyan)" stroke-width="1" opacity=".35" stroke-dasharray="70 1880"><animate attributeName="stroke-dashoffset" from="1950" to="0" dur="9s" repeatCount="indefinite"/></rect>
 </svg>
