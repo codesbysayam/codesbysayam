@@ -117,7 +117,8 @@ A full-stack portfolio for presenting engineering projects, skills, credentials,
   <a href="https://github.com/codesbysayam/mausam_sih-26"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View MAUSAM source code" /></a>
   <a href="https://mausamgovt.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open MAUSAM live demo" /></a>
 </div>
-> Smart India Hackathon 2026 · Problem Statement **SIH26076** · Team **Algnite**
+
+> Smart India Hackathon 2026 · Problem Statement <strong>SIH26076</strong> · Team <strong>Algnite</strong>
 
 <div align="center">
   <a href="https://github.com/codesbysayam/mausam_sih-26">
