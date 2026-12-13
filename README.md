@@ -75,56 +75,9 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 
 <div align="center">
 
-<img src="./profile/academic-accent.svg" width="100%" alt="Animated academic profile accent" />
-
 <div align="center">
 
-<table width="100%">
-<tbody>
-<tr>
-<td width="72%" valign="middle">
-<strong>🎓 UNDERGRADUATE · B.TECH CSE (AI &amp; ML)</strong><br/>
-<sub>Kalinga Institute of Industrial Technology (KIIT) · Bhubaneswar</sub><br/><br/>
-<strong>Current Standing</strong> · 2nd Year, 4th Semester<br/>
-<strong>Expected Graduation</strong> · 2029
-</td>
-<td width="28%" align="center" valign="middle">
-<img src="https://img.shields.io/badge/FIRST--YEAR_CGPA-9.06%2F10.0-0d3347?style=for-the-badge&amp;labelColor=102638&amp;color=0d3347" alt="First-Year CGPA 9.06 out of 10"/>
-</td>
-</tr>
-</tbody>
-</table>
-
-<table width="100%">
-<tbody>
-<tr>
-<td width="72%" valign="middle">
-<strong>📘 CBSE CLASS 12 · 2024–2025</strong><br/>
-<sub>Senior Secondary · Science Stream</sub><br/><br/>
-<strong>Stream:</strong> Science with Biology alongside Mathematics, Physics and Chemistry (not PCM).<br/>
-<strong>Subjects:</strong> English · Hindi · Mathematics · Physics · Biology · Chemistry
-</td>
-<td width="28%" align="center" valign="middle">
-<img src="https://img.shields.io/badge/BOARD_SCORE-86.2%25-164e63?style=for-the-badge&amp;labelColor=102638&amp;color=164e63" alt="Class 12 board score 86.2 percent"/>
-</td>
-</tr>
-</tbody>
-</table>
-
-<table width="100%">
-<tbody>
-<tr>
-<td width="72%" valign="middle">
-<strong>📗 CBSE CLASS 10 · 2022–2023</strong><br/>
-<sub>Secondary School · Aditya Birla Vani Bharati</sub><br/><br/>
-<strong>Subjects:</strong> English · Hindi · Science · Social Science · Mathematics · Information Technology
-</td>
-<td width="28%" align="center" valign="middle">
-<img src="https://img.shields.io/badge/BOARD_SCORE-92.6%25-164e63?style=for-the-badge&amp;labelColor=102638&amp;color=164e63" alt="Class 10 board score 92.6 percent"/>
-</td>
-</tr>
-</tbody>
-</table>
+<img src="./profile/academic-accent.svg" width="100%" alt="Animated academic profile dashboard with undergraduate and CBSE results" />
 
 </div>
 
