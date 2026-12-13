@@ -78,20 +78,30 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 <table width="100%">
   <thead>
     <tr>
-      <th width="52%" align="left">🎓 EDUCATION</th>
-      <th width="24%" align="center">📊 FIRST-YEAR CGPA</th>
-      <th width="24%" align="center">🎯 GRADUATION</th>
+      <th width="64%" align="left">🎓 EDUCATION &amp; ACADEMIC HISTORY</th>
+      <th width="18%" align="center">📊 FIRST-YEAR CGPA</th>
+      <th width="18%" align="center">🎯 GRADUATION</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left" valign="middle">
-        <strong>School</strong><br/>Aditya Birla Vani Bharati<br/><br/>
-        <strong>University</strong><br/>Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar<br/><br/>
-        <strong>Degree</strong><br/>B.Tech · Computer Science & Engineering (AI &amp; ML)<br/><br/>
-        <strong>Current Status</strong><br/>2nd Year · 4th Semester
+      <td align="left" valign="top">
+        <strong>HIGHER EDUCATION · KIIT UNIVERSITY</strong><br/>
+        <strong>Institution:</strong> Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar<br/>
+        <strong>Degree:</strong> B.Tech in Computer Science and Engineering (AI &amp; ML)<br/>
+        <strong>Status:</strong> Undergraduate · 2nd Year, 4th Semester<br/><br/>
+
+        <strong>CBSE CLASS 12 BOARD EXAMINATION · 2024–2025</strong><br/>
+        <strong>Overall Score:</strong> 86.2%<br/>
+        <strong>Stream:</strong> Science with Biology alongside Mathematics, Physics and Chemistry (not PCM)<br/>
+        <strong>Subjects (6):</strong> English, Hindi, Mathematics, Physics, Biology, Chemistry<br/><br/>
+
+        <strong>CBSE CLASS 10 BOARD EXAMINATION · 2022–2023</strong><br/>
+        <strong>School:</strong> Aditya Birla Vani Bharati<br/>
+        <strong>Overall Score:</strong> 92.6%<br/>
+        <strong>Subjects (6):</strong> English, Hindi, Science, Social Science, Mathematics, Information Technology
       </td>
-      <td align="center" valign="middle"><strong>9.06 / 10</strong></td>
+      <td align="center" valign="middle"><strong>9.06 / 10.0</strong></td>
       <td align="center" valign="middle"><strong>2029</strong></td>
     </tr>
   </tbody>
