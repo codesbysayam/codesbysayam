@@ -15,7 +15,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com/codesbysayam"><img src="https://img.shields.io/badge/GitHub%20Profile-Visit%20Profile-7dd3fc?style=flat-square&labelColor=0a2a3a&color=0d3347" alt="Profile Views" /></a>
+  <a href="https://github.com/codesbysayam"><img src="https://img.shields.io/badge/GitHub%20Profile-Visit%20Profile-7dd3fc?style=flat-square&labelColor=0a2a3a&color=0d3347" alt="GitHub Profile" /></a>
   &nbsp;
   <a href="https://github.com/codesbysayam?tab=followers"><img src="https://img.shields.io/github/followers/codesbysayam?label=Followers&style=flat-square&color=7dd3fc&labelColor=0a2a3a" alt="Followers" /></a>
   &nbsp;
@@ -28,11 +28,13 @@
 
 <div align="center">
 
-[ABOUT](#-who-i-am) &nbsp;·&nbsp; [PROJECTS](#-featured-projects) &nbsp;·&nbsp; [STACK](#️-tech-stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#-achievements--highlights) &nbsp;·&nbsp; [STATS](#-github-stats) &nbsp;·&nbsp; [CONNECT](#-lets-connect)
+[ABOUT](#about) &nbsp;·&nbsp; [PROJECTS](#projects) &nbsp;·&nbsp; [STACK](#stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#achievements) &nbsp;·&nbsp; [STATS](#stats) &nbsp;·&nbsp; [CONNECT](#connect)
 
 </div>
 
 ---
+
+<a id="about"></a>
 
 ## 🧑‍💻 Who I Am
 
@@ -84,6 +86,8 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 > **Learn deeply. Build boldly. Break things. Fix them. Ship better.**
 
 ---
+
+<a id="projects"></a>
 
 ## 🚀 Featured Projects
 
@@ -249,6 +253,8 @@ Technology, future trends, finance, psychology, motivation and perspective-chang
 
 ---
 
+<a id="stack"></a>
+
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -313,6 +319,8 @@ Technology, future trends, finance, psychology, motivation and perspective-chang
 
 ---
 
+<a id="achievements"></a>
+
 ## 🏆 Achievements & Highlights
 
 <div align="center">
@@ -352,6 +360,8 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 - 🧠 DataForge 2026 — KDAG, IIT Kharagpur — **Finalist**
 
 ---
+
+<a id="stats"></a>
 
 ## 📊 GitHub Overview
 
@@ -479,6 +489,8 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 > **The goal isn't to know everything. The goal is to keep getting better at building.**
 
 ---
+
+<a id="connect"></a>
 
 ## 🤝 Let's Connect
 
