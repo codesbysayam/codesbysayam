@@ -92,6 +92,11 @@ My work sits around **Artificial Intelligence, Machine Learning, Computer Vision
 ## 🚀 Featured Projects
 
 ### 💻 [Personal Portfolio — Interactive Engineering Showcase](https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio)
+
+<div align="center">
+  <a href="https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Personal Portfolio source code" /></a>
+  <a href="https://www.sayammukherjee.in"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open Personal Portfolio live demo" /></a>
+</div>
 > React 19 · TypeScript · Express · GitHub telemetry · Portfolio systems
 
 <div align="center">
@@ -107,6 +112,11 @@ A full-stack portfolio for presenting engineering projects, skills, credentials,
 ---
 
 ### 🌦️ MAUSAM — *Atmospheric Intelligence Platform*
+
+<div align="center">
+  <a href="https://github.com/codesbysayam/mausam_sih-26"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View MAUSAM source code" /></a>
+  <a href="https://mausamgovt.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open MAUSAM live demo" /></a>
+</div>
 > Smart India Hackathon 2026 · Problem Statement **SIH26076** · Team **Algnite**
 
 <div align="center">
@@ -131,6 +141,11 @@ A coordinates-first atmospheric intelligence platform for India, bringing togeth
 ---
 
 ### 👁️ [SightForge — Real-Time Computer Vision Platform](https://github.com/codesbysayam/SightForge)
+
+<div align="center">
+  <a href="https://github.com/codesbysayam/SightForge"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View SightForge source code" /></a>
+  <a href="https://sightforge-yolov8.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open SightForge live demo" /></a>
+</div>
 > Browser-local detection · Optional YOLOv8 / FastAPI backend · Multi-object tracking
 
 <div align="center">
@@ -154,6 +169,11 @@ A real-time computer-vision platform with two runtime paths: browser-local detec
 ---
 
 ### 🧠 MEMORY IN MOTION — *Recurrent Memory for In-Context Learning*
+
+<div align="center">
+  <a href="https://github.com/codesbysayam/Memory-in-Motion"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View MEMORY IN MOTION source code" /></a>
+  <a href="https://memoryinmotion.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open MEMORY IN MOTION live demo" /></a>
+</div>
 > DataForge 2026 · KDAG, IIT Kharagpur · Pathway: **Explain the Frontier** · **Finalist**
 
 <div align="center">
@@ -173,6 +193,11 @@ An interactive mechanistic laboratory for understanding recurrent memory and the
 ### 🤖 [Operon — Autonomous Operations Platform](https://github.com/codesbysayam/Operon)
 
 <div align="center">
+  <a href="https://github.com/codesbysayam/Operon"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Operon source code" /></a>
+  <a href="https://operonpro.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open Operon live demo" /></a>
+</div>
+
+<div align="center">
   <a href="https://github.com/codesbysayam/Operon">
     <img width="500" src="./profile/pin-operon.svg" alt="🤖 Operon project card" />
   </a>
@@ -185,6 +210,11 @@ A human-governed multi-agent operations platform for Support, Finance, HR and Op
 ---
 
 ### 🧠 [AXIOM — Autonomous Operations Control Plane](https://github.com/codesbysayam/AXIOM)
+
+<div align="center">
+  <a href="https://github.com/codesbysayam/AXIOM"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View AXIOM source code" /></a>
+  <a href="https://axiomwcc.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open AXIOM live demo" /></a>
+</div>
 
 <div align="center">
   <a href="https://github.com/codesbysayam/AXIOM">
@@ -201,6 +231,11 @@ An autonomous operations control plane for coordinating multi-step AI-agent work
 ### 🎨 [Inkloom — Specialized AI Logo Construction](https://github.com/codesbysayam/inkloom)
 
 <div align="center">
+  <a href="https://github.com/codesbysayam/inkloom"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Inkloom source code" /></a>
+  <a href="https://inkloom.art"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open Inkloom live demo" /></a>
+</div>
+
+<div align="center">
   <a href="https://github.com/codesbysayam/inkloom">
     <img width="500" src="./profile/pin-inkloom.svg" alt="Inkloom project card" />
   </a>
@@ -215,6 +250,11 @@ Inkloom is developing a construction-based logo workflow: brand analysis turns a
 ### 🎓 [Campus Connect — College Event Management](https://github.com/codesbysayam/CAMPUSCONNECT_1273)
 
 <div align="center">
+  <a href="https://github.com/codesbysayam/CAMPUSCONNECT_1273"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Campus Connect source code" /></a>
+  <a href="https://campusconnect1273.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-0d3347?style=for-the-badge&logo=vercel&logoColor=7dd3fc" alt="Open Campus Connect live demo" /></a>
+</div>
+
+<div align="center">
   <a href="https://github.com/codesbysayam/CAMPUSCONNECT_1273">
     <img width="500" src="./profile/pin-campusconnect.svg" alt="Campus Connect project card" />
   </a>
@@ -227,6 +267,11 @@ A Next.js event-management app with student discovery, search and category filte
 ---
 
 ### 💻 [Sayam Solves — LeetCode & DSA](https://github.com/codesbysayam/sayam-solves)
+
+<div align="center">
+  <a href="https://github.com/codesbysayam/sayam-solves"><img src="https://img.shields.io/badge/</>%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Sayam Solves source code" /></a>
+  <img src="https://img.shields.io/badge/Live%20Demo-Not%20deployed-555555?style=for-the-badge" alt="No live demo currently deployed" />
+</div>
 
 <div align="center">
   <a href="https://github.com/codesbysayam/sayam-solves">
