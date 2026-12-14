@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="226" viewBox="0 0 1000 226" role="img" aria-labelledby="title desc">
+<title id="title">How I build — Learn, Experiment, Build, Ship</title>
+<desc id="desc">A four-stage engineering workflow with animated connecting progress, staggered glowing nodes and concise descriptions.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102235"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="2" y="2" width="996" height="222" rx="20" fill="url(#bg)" stroke="#29475d" stroke-width="2"/>
+<text x="30" y="36" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">THE ENGINEERING LOOP</text>
+<text x="970" y="36" fill="#8299ad" font-family="Arial,sans-serif" font-size="12" text-anchor="end">THINK CLEARLY · BUILD PRACTICALLY</text>
+<path d="M130 112H870" stroke="#29475d" stroke-width="4" stroke-linecap="round"/>
+<path d="M130 112H870" stroke="url(#beam)" stroke-width="4" stroke-linecap="round" stroke-dasharray="100 640"><animate attributeName="stroke-dashoffset" values="740;0" dur="5s" repeatCount="indefinite"/></path>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <g transform="translate(130 112)">
+  <circle r="31" fill="#12334a" stroke="#38bdf8" stroke-width="2"/><circle r="39" fill="none" stroke="#7dd3fc" opacity=".45"><animate attributeName="r" values="34;44;34" dur="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="3.6s" repeatCount="indefinite"/></circle>
+  <text y="9" font-size="25">📚</text><text y="-56" fill="#f1f5f9" font-size="19" font-weight="700">01 · LEARN</text><text y="67" fill="#9db2c5" font-size="13">Master fundamentals</text>
+ </g>
+ <g transform="translate(377 112)">
+  <circle r="31" fill="#12334a" stroke="#38bdf8" stroke-width="2"/><text y="9" font-size="25">🧪</text><text y="-56" fill="#f1f5f9" font-size="19" font-weight="700">02 · EXPERIMENT</text><text y="67" fill="#9db2c5" font-size="13">Test ideas & prototypes</text>
+  <circle r="35" fill="none" stroke="#7dd3fc" opacity=".28"><animate attributeName="r" values="32;40;32" dur="3.6s" begin=".8s" repeatCount="indefinite"/></circle>
+ </g>
+ <g transform="translate(623 112)">
+  <circle r="31" fill="#12334a" stroke="#38bdf8" stroke-width="2"/><text y="9" font-size="25">🛠️</text><text y="-56" fill="#f1f5f9" font-size="19" font-weight="700">03 · BUILD</text><text y="67" fill="#9db2c5" font-size="13">Make useful products</text>
+  <circle r="35" fill="none" stroke="#7dd3fc" opacity=".28"><animate attributeName="r" values="32;40;32" dur="3.6s" begin="1.6s" repeatCount="indefinite"/></circle>
+ </g>
+ <g transform="translate(870 112)">
+  <circle r="31" fill="#12334a" stroke="#38bdf8" stroke-width="2"/><text y="9" font-size="25">🚀</text><text y="-56" fill="#f1f5f9" font-size="19" font-weight="700">04 · SHIP</text><text y="67" fill="#9db2c5" font-size="13">Deploy & iterate</text>
+  <circle r="35" fill="none" stroke="#7dd3fc" opacity=".28"><animate attributeName="r" values="32;40;32" dur="3.6s" begin="2.4s" repeatCount="indefinite"/></circle>
+ </g>
+</g>
+<circle r="5" fill="#e0f2fe" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" path="M130 112H870"/></circle>
+<text x="500" y="205" fill="#6f879d" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" letter-spacing="2">BREAK · DEBUG · IMPROVE · REPEAT</text>
+</svg>
