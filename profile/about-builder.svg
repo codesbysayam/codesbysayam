@@ -43,7 +43,7 @@
  <path d="M10 11h14M10 17h9M10 23h12" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round"/>
  <animateTransform attributeName="transform" type="translate" values="540 117;540 108;540 117" dur="4s" repeatCount="indefinite"/>
 </g>
-<g transform="translate(880 70)">
+<g transform="translate(880 112)">
  <circle cx="0" cy="0" r="22" fill="#173b54" stroke="#4b91b8"/>
  <path d="M-8 0l5 5 11 -12" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
  <animate attributeName="opacity" values=".65;1;.65" dur="3s" repeatCount="indefinite"/>
