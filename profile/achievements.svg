@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Achievements and highlights</title>
+<desc id="desc">Four achievement cards for DataForge 2026 finalist, Technex 2026 finalist, Toycathon 2021 national top 15 finalist, and Smart India Hackathon 2026 Team Algnite software track, plus a table tennis milestone timeline.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102235"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+ @keyframes sweep{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+ .card{animation:rise .65s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:center}
+ .c2{animation-delay:.12s}.c3{animation-delay:.24s}.c4{animation-delay:.36s}
+ .edge{stroke-dasharray:70 830;animation:sweep 7s linear infinite}
+ @media(prefers-reduced-motion:reduce){.card,.edge{animation:none}}
+ </style>
+</defs>
+<rect x="2" y="2" width="996" height="326" rx="20" fill="url(#bg)" stroke="#29475d" stroke-width="2"/>
+<text x="28" y="34" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">SELECTED MILESTONES</text>
+<text x="970" y="34" fill="#8198ad" font-family="Arial,sans-serif" font-size="11" text-anchor="end" letter-spacing="1.5">COMPETITIONS · INNOVATION · SPORT</text>
+<g class="card">
+ <rect x="24" y="55" width="464" height="102" rx="13" fill="#122b3e" stroke="#2c526b"/>
+ <rect x="24" y="55" width="4" height="102" rx="2" fill="#38bdf8"/>
+ <text x="48" y="84" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">DataForge 2026</text>
+ <text x="48" y="108" fill="#9db5c8" font-family="Arial,sans-serif" font-size="13">KDAG · IIT Kharagpur</text>
+ <rect x="342" y="72" width="124" height="30" rx="15" fill="#123d55" stroke="#28749a"/>
+ <text x="404" y="92" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">FINALIST</text>
+ <text x="48" y="137" fill="#6f8da5" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.4">PATHWAY TRACK</text>
+</g>
+<g class="card c2">
+ <rect x="512" y="55" width="464" height="102" rx="13" fill="#122b3e" stroke="#2c526b"/>
+ <rect x="512" y="55" width="4" height="102" rx="2" fill="#818cf8"/>
+ <text x="536" y="84" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Technex 2026</text>
+ <text x="536" y="108" fill="#9db5c8" font-family="Arial,sans-serif" font-size="13">IIT (BHU), Varanasi</text>
+ <rect x="830" y="72" width="124" height="30" rx="15" fill="#282d55" stroke="#555eaa"/>
+ <text x="892" y="92" fill="#c7caff" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1">FINALIST</text>
+ <text x="536" y="137" fill="#6f8da5" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.4">TECHNICAL COMPETITION</text>
+</g>
+<g class="card c3">
+ <rect x="24" y="171" width="464" height="102" rx="13" fill="#122b3e" stroke="#2c526b"/>
+ <rect x="24" y="171" width="4" height="102" rx="2" fill="#fbbf24"/>
+ <text x="48" y="200" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Toycathon 2021</text>
+ <text x="48" y="224" fill="#9db5c8" font-family="Arial,sans-serif" font-size="13">National-level competition</text>
+ <rect x="320" y="188" width="146" height="30" rx="15" fill="#443719" stroke="#8a6b2d"/>
+ <text x="393" y="208" fill="#fcd979" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing=".8">TOP 15 FINALIST</text>
+ <text x="48" y="253" fill="#6f8da5" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.4">NATIONAL FINALS</text>
+</g>
+<g class="card c4">
+ <rect x="512" y="171" width="464" height="102" rx="13" fill="#122b3e" stroke="#2c526b"/>
+ <rect x="512" y="171" width="4" height="102" rx="2" fill="#34d399"/>
+ <text x="536" y="200" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Smart India Hackathon 2026</text>
+ <text x="536" y="224" fill="#9db5c8" font-family="Arial,sans-serif" font-size="13">Team Algnite</text>
+ <rect x="824" y="188" width="130" height="30" rx="15" fill="#123d36" stroke="#287a65"/>
+ <text x="889" y="208" fill="#86efc4" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing=".7">SOFTWARE TRACK</text>
+ <text x="536" y="253" fill="#6f8da5" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.4">SIH26076 · MAUSAM</text>
+</g>
+<path d="M24 291H976" stroke="#29475d"/>
+<text x="28" y="314" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">🏓 TABLE TENNIS</text>
+<text x="220" y="314" fill="#b7c9d8" font-family="Arial,sans-serif" font-size="12">Started 2013</text>
+<path d="M310 310H365" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="310" cy="310" r="3" fill="#7dd3fc"/><circle cx="365" cy="310" r="3" fill="#7dd3fc"/>
+<text x="385" y="314" fill="#b7c9d8" font-family="Arial,sans-serif" font-size="12">District representation · 2019</text>
+<path d="M650 310H700" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="650" cy="310" r="3" fill="#7dd3fc"/><circle cx="700" cy="310" r="3" fill="#7dd3fc"/>
+<text x="720" y="314" fill="#b7c9d8" font-family="Arial,sans-serif" font-size="12">Finals / Top 15 · 2021</text>
+<rect x="2" y="2" width="996" height="326" rx="20" fill="none" stroke="url(#cyan)" stroke-width="1.2" opacity=".55" class="edge"/>
+</svg>
