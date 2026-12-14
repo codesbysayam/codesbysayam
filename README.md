@@ -292,29 +292,10 @@ Technology, future trends, finance, psychology, motivation and perspective-chang
 ## 🏆 Achievements & Highlights
 
 <div align="center">
-  <img src="https://img.shields.io/badge/DataForge%202026-FINALIST-0d3347?style=for-the-badge&labelColor=0a2a3a" alt="DataForge 2026 Finalist" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Technex%202026-FINALIST-0d3347?style=for-the-badge&labelColor=0a2a3a" alt="Technex 2026 Finalist" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Toycathon%202021-TOP%2015%20FINALIST-0d3347?style=for-the-badge&labelColor=0a2a3a" alt="Toycathon 2021" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/SIH%202026-SOFTWARE%20TRACK-0d3347?style=for-the-badge&labelColor=0a2a3a" alt="SIH 2026" />
+
+<img src="./profile/achievements.svg" width="100%" alt="Animated achievements: DataForge finalist, Technex finalist, Toycathon Top 15 finalist, Smart India Hackathon software track and table tennis milestones" />
+
 </div>
-
-### 🧩 Toycathon 2021
-Reached the **National-level finals / Top 15** in Toycathon 2021.
-
-### 🏓 Table Tennis
-Started playing in 2013 · Represented district level in 2019 · Reached finals / Top 15 level in 2021.
-
-### 🚀 Competitions & Events
-
-- 🏆 Toycathon 2021
-- 🧠 Technex'26 — IIT BHU — **Finalist**
-- 🎉 KIIT Fest
-- 💻 Hackathons & Coding Events
-- 🚀 Smart India Hackathon 2026 — Team **Algnite**
-- 🧠 DataForge 2026 — KDAG, IIT Kharagpur — **Finalist**
 
 ---
 
