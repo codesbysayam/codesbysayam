@@ -78,9 +78,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git reset --mixed origin/main
           git add profile/stats.svg profile/top-langs.svg profile/trophy.svg profile/activity-graph.svg
           git commit -m "chore: refresh profile widgets" || echo "No widget changes"
-          git pull --rebase origin main
           git push origin HEAD:main
 
   snake:
