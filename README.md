@@ -323,15 +323,20 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 ## 📊 GitHub Overview
 
 <div align="center">
-  <img height="170" src="./profile/stats.svg" alt="GitHub Stats" />
-  &nbsp;
-  <img width="500" src="./profile/top-langs.svg" alt="Most used programming languages" />
-</div>
 
-<br/>
+<table>
+<tr>
+<td align="center" valign="middle">
+<img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
+</td>
+<td align="center" valign="middle">
+<img src="./profile/top-langs.svg" height="165" alt="Most used programming languages" />
+</td>
+</tr>
+</table>
 
-<div align="center">
-  <img height="170" src="./profile/streak.svg" alt="GitHub Streak" />
+<img src="./profile/streak.svg" width="100%" alt="Animated GitHub activity workflow" />
+
 </div>
 
 ---
