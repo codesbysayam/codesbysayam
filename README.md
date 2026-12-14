@@ -369,59 +369,6 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 
 ---
 
-## 🎯 Current Focus
-
-<div align="center">
-
-**AI / ML** &nbsp;→&nbsp; **Computer Vision** &nbsp;→&nbsp; **Full-stack Products** &nbsp;→&nbsp; **DSA**
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AI & Machine Learning
-- Strengthen ML and deep-learning fundamentals
-- Experiment with practical AI workflows
-- Explore Generative AI and model behaviour
-
-</td>
-<td width="50%" valign="top">
-
-### 👁️ Computer Vision
-- Build real-time detection pipelines
-- Explore tracking and Edge AI
-- Improve practical YOLOv8 / PyTorch skills
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Product Engineering
-- Build responsive full-stack products
-- Improve architecture, UX and reliability
-- Turn prototypes into usable systems
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 Core CS
-- DSA and problem solving
-- Stronger software-engineering fundamentals
-- Better debugging, Git and deployment practices
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**Portfolio Engineering** · **MAUSAM** · **SightForge** · **MEMORY IN MOTION** · **AXIOM**
-
-</div>
-
 ## 🔁 How I Build
 
 <div align="center">
