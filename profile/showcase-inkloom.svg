@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+<title id="title">INKLOOM project card</title><desc id="desc">A structured brand-to-mark workflow for typography, symbol construction and composition rules.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111d2a"/><stop offset="1" stop-color="#0b1118"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f9a8d4" stop-opacity="0"/><stop offset=".5" stop-color="#f9a8d4" stop-opacity=".95"/><stop offset="1" stop-color="#f9a8d4" stop-opacity="0"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="1.5" y="1.5" width="997" height="247" rx="22" fill="url(#bg)" stroke="#31475a" stroke-width="2"/>
+<rect x="2" y="2" width="7" height="246" rx="4" fill="#f9a8d4"/>
+<path d="M34 38H966" stroke="#26394a" stroke-width="1"/>
+<circle cx="48" cy="27" r="4" fill="#f9a8d4"><animate attributeName="opacity" values=".45;1;.45" dur="2.8s" repeatCount="indefinite"/></circle>
+<text x="68" y="32" fill="#8ca4b9" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">CONSTRUCTION-BASED LOGO WORKFLOW</text>
+<text x="46" y="91" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="34" font-weight="800" letter-spacing=".5">INKLOOM</text>
+<text x="48" y="132" fill="#c2d0dc" font-family="Arial,sans-serif" font-size="18">A structured brand-to-mark workflow for typography, symbol construction and composition rules.</text>
+<text x="48" y="181" fill="#f9a8d4" font-family="Arial,sans-serif" font-size="15" font-weight="600">TypeScript  ·  React  ·  PostgreSQL  ·  Docker</text>
+<rect x="48" y="207" width="904" height="1.5" fill="#26394a"/>
+<text x="48" y="232" fill="#f9a8d4" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">EARLY ACCESS  ·  GENERATION NOT LIVE</text>
+<text x="951" y="232" text-anchor="end" fill="#71869a" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">PROJECT 07</text>
+<rect x="20" y="2" width="180" height="2.5" rx="1" fill="url(#line)" filter="url(#glow)"><animate attributeName="x" values="20;800;20" dur="8s" repeatCount="indefinite"/></rect>
+</svg>
