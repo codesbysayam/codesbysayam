@@ -45,9 +45,26 @@ jobs:
       - name: Generate GitHub trophies
         uses: soulteary/github-profile-trophy-action@v1.0.0
         with:
-          options: username=${{ github.repository_owner }}&theme=nord&no-frame=true&no-bg=true&row=1&column=7
+          options: username=${{ github.repository_owner }}&theme=nord&no-frame=true&no-bg=true&title=Commits,Experience,PullRequest,Followers&row=1&column=4&margin-w=12&margin-h=4
           path: profile/trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+
+      - name: Animate trophy cards
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          path = Path('profile/trophy.svg')
+          svg = path.read_text()
+          delays = iter(['0ms', '120ms', '240ms', '360ms'])
+          pattern = re.compile(r'(<svg\s+x="(?:0|110|220|330)"\s+y="0"\s+width="110")')
+          def add_animation(match):
+              return match.group(1) + f'class="trophy-card" style="animation-delay:{next(delays)}"'
+          svg = pattern.sub(add_animation, svg)
+          style = '<style>@keyframes trophyReveal{from{opacity:0;transform:translateY(9px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}.trophy-card{transform-box:fill-box;transform-origin:center;animation:trophyReveal .7s cubic-bezier(.2,.8,.2,1) both}@media(prefers-reduced-motion:reduce){.trophy-card{animation:none}}</style>'
+          svg = svg.replace('><svg', '>' + style + '<svg', 1)
+          path.write_text(svg)
+          PY
 
       - name: Generate contribution activity graph
         uses: maurodesouza/github-readme-activity-graph-action@v1
