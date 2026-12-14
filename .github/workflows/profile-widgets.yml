@@ -57,7 +57,7 @@ jobs:
           path = Path('profile/trophy.svg')
           svg = path.read_text()
           delays = iter(['0ms', '120ms', '240ms', '360ms'])
-          pattern = re.compile(r'(<svg\s+x="(?:0|110|220|330)"\s+y="0"\s+width="110")')
+          pattern = re.compile(r'(<svg\s+x="[^"]+"\s+y="0"\s+width="110")')
           def add_animation(match):
               return match.group(1) + f'class="trophy-card" style="animation-delay:{next(delays)}"'
           svg = pattern.sub(add_animation, svg)
