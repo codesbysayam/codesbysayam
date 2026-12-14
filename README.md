@@ -372,30 +372,67 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 ## 🔁 How I Build
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2200&pause=650&color=7dd3fc&center=true&vCenter=true&repeat=true&width=700&height=42&lines=Learn+%E2%86%92+Experiment+%E2%86%92+Build;Break+%E2%86%92+Debug+%E2%86%92+Improve;Test+%E2%86%92+Ship+%E2%86%92+Repeat" alt="Animated learning loop" />
+
+<img src="./profile/build-loop.svg" width="100%" alt="Animated engineering workflow: Learn, Experiment, Build, Ship" />
+
 </div>
 
-<br/>
+### 🧭 The Process Behind Each Build
+
+<table>
+<tr>
+<td width="33%" align="left" valign="top">
+
+**01 · 📚 LEARN**
+
+Understand the problem, strengthen fundamentals and identify constraints.
+
+</td>
+<td width="33%" align="left" valign="top">
+
+**02 · 🧪 EXPERIMENT**
+
+Explore tools, test assumptions and prototype the smallest useful solution.
+
+</td>
+<td width="33%" align="left" valign="top">
+
+**03 · 🛠️ BUILD**
+
+Turn validated ideas into functional, responsive and maintainable products.
+
+</td>
+</tr>
+<tr>
+<td width="33%" align="left" valign="top">
+
+**04 · 🐛 DEBUG**
+
+Find root causes, test edge cases and fix what breaks.
+
+</td>
+<td width="33%" align="left" valign="top">
+
+**05 · 📈 IMPROVE**
+
+Refine performance, usability, reliability and implementation quality.
+
+</td>
+<td width="33%" align="left" valign="top">
+
+**06 · 🚀 SHIP**
+
+Deploy, document, learn from feedback and keep iterating.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-| 📚 LEARN | 🧪 EXPERIMENT | 🛠️ BUILD | 🚀 SHIP |
-|---|---|---|---|
-| Strengthen fundamentals | Try new models & tools | Turn ideas into products | Test, deploy & iterate |
-| Study AI/ML + DSA | Prototype quickly | Focus on real use cases | Improve from feedback |
+*The goal isn't to know everything. It's to keep getting better at building.*
 
 </div>
-
-### 🧭 My Build Loop
-
-**01 · Learn** → understand the fundamentals  
-**02 · Experiment** → test ideas without over-engineering  
-**03 · Build** → create a functional version  
-**04 · Break & Debug** → find the weak points  
-**05 · Improve** → refine performance, UX and reliability  
-**06 · Ship** → release, evaluate and keep iterating
-
-> **The goal isn't to know everything. The goal is to keep getting better at building.**
 
 ---
 
@@ -404,19 +441,32 @@ Started playing in 2013 · Represented district level in 2019 · Reached finals 
 ## 🤝 Let's Connect
 
 <div align="center">
-  <a href="https://github.com/codesbysayam"><img src="https://img.shields.io/badge/GitHub-codesbysayam-0d1117?style=for-the-badge&logo=github&logoColor=7dd3fc" alt="GitHub" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/sayam-mukherjee-b96209324/"><img src="https://img.shields.io/badge/LinkedIn-Sayam%20Mukherjee-0d1117?style=for-the-badge&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://www.sayammukherjee.in"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0d1117?style=for-the-badge&logo=google-chrome&logoColor=7dd3fc" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="mailto:sayammukherjee1506@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=7dd3fc" alt="Gmail" /></a>
-</div>
 
-<br/>
+<a href="https://github.com/codesbysayam"><img src="https://img.shields.io/badge/GITHUB-CODESBYSAYAM-102235?style=for-the-badge&logo=github&logoColor=7dd3fc&labelColor=17334a" alt="GitHub: codesbysayam" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/sayam-mukherjee-b96209324/"><img src="https://img.shields.io/badge/LINKEDIN-SAYAM%20MUKHERJEE-102235?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&labelColor=17334a" alt="LinkedIn: Sayam Mukherjee" /></a>
+&nbsp;
+<a href="https://www.sayammukherjee.in"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-102235?style=for-the-badge&logo=google-chrome&logoColor=7dd3fc&labelColor=17334a" alt="Personal portfolio" /></a>
+&nbsp;
+<a href="mailto:sayammukherjee1506@gmail.com"><img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-102235?style=for-the-badge&logo=gmail&logoColor=7dd3fc&labelColor=17334a" alt="Email Sayam" /></a>
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=nord" alt="GitHub quote" />
+<br/><br/>
+
+<table>
+<tr>
+<td align="left" width="70%" valign="middle">
+
+*“All repairs tend to destroy structure, to increase the entropy and disorder of a system.”*
+
+</td>
+<td align="right" width="30%" valign="middle">
+
+**— Fred Brooks**
+
+</td>
+</tr>
+</table>
+
 </div>
 
 <br/>
