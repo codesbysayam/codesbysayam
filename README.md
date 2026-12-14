@@ -42,52 +42,84 @@
 
 *AI & ML student · Full-stack builder · Computer vision enthusiast*
 
+<img src="./profile/about-builder.svg" width="100%" alt="Animated illustration: curious by nature, builder by practice" />
+
 </div>
 
-<br/>
+I'm **Sayam Mukherjee**, a **B.Tech CSE (AI & ML) student at KIIT University**. I enjoy taking ideas from rough concepts to usable technical products — understanding the system, testing the assumptions and refining the details that make software reliable.
 
-<img align="right" alt="Coding animation" width="290" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
-
-I'm **Sayam Mukherjee**, a **B.Tech CSE (AI & ML) student at KIIT University** who enjoys taking an idea from a rough concept to a usable technical product.
-
-My work sits around **Artificial Intelligence, Machine Learning, Computer Vision, Full Stack Development and DSA**. I like understanding how systems work under the hood, experimenting with them, and then turning that learning into something people can actually use.
+My interests span **Artificial Intelligence, Machine Learning, Computer Vision, Full-stack Development and Data Structures & Algorithms**. I’m especially drawn to projects where intelligent systems meet practical engineering.
 
 ### ⚙️ How I Work
 
-- 🧠 **Understand** the problem before choosing the technology.
-- 🔬 **Experiment** with models, architectures and implementation ideas.
-- 🛠️ **Build** practical, responsive and maintainable solutions.
-- 🐛 **Debug** aggressively and learn from what breaks.
-- 🚀 **Ship** working versions instead of waiting for perfection.
-- 📈 **Iterate** using feedback, testing and measurable improvement.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### 🔥 Right Now
+**01 · 🧠 Understand**
 
-| Area | What I'm working toward |
+Start with the problem, users and constraints. Choose technology only after the goal is clear.
+
+</td>
+<td width="33%" valign="top">
+
+**02 · 🔬 Experiment**
+
+Test models, architectures and implementation ideas. Validate assumptions early.
+
+</td>
+<td width="33%" valign="top">
+
+**03 · 🛠️ Build**
+
+Turn the strongest approach into a responsive, maintainable working product.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**04 · 🐛 Debug**
+
+Trace failures, inspect edge cases and fix the underlying cause — not just the symptom.
+
+</td>
+<td width="33%" valign="top">
+
+**05 · 🚀 Ship**
+
+Release usable versions, document what matters and make the work accessible.
+
+</td>
+<td width="33%" valign="top">
+
+**06 · 📈 Iterate**
+
+Use testing and feedback to improve performance, usability and reliability.
+
+</td>
+</tr>
+</table>
+
+### 🔥 Current Focus
+
+| Area | Current direction |
 |---|---|
-| 🤖 **AI / ML** | Practical machine learning, deep learning & Generative AI |
-| 👁️ **Computer Vision** | Detection, tracking & Edge AI with YOLOv8 / PyTorch |
-| 🌐 **Full Stack** | Building complete, responsive and user-focused products |
-| 🧩 **DSA** | Stronger problem solving, algorithms & core CS fundamentals |
-| 🚀 **Product Building** | Portfolio engineering, MAUSAM, SightForge, MEMORY IN MOTION & agentic systems |
-
-<br clear="right"/>
+| 🤖 **AI & Machine Learning** | Practical ML, deep learning and generative AI systems |
+| 👁️ **Computer Vision** | Detection, tracking and Edge AI with YOLOv8 / PyTorch |
+| 🌐 **Full-stack Engineering** | End-to-end applications, architecture and product UX |
+| 🧩 **DSA & Core CS** | Algorithms, problem solving and stronger fundamentals |
+| 🚀 **Product Development** | MAUSAM, SightForge, MEMORY IN MOTION, agentic systems and portfolio engineering |
 
 <div align="center">
 
-<div align="center">
+<img src="./profile/academic-accent.svg" width="100%" alt="Academic profile dashboard" />
 
-<img src="./profile/academic-accent.svg" width="100%" alt="Animated academic profile dashboard with undergraduate and CBSE results" />
-
-</div>
-
-**AI / ML** &nbsp;·&nbsp; **Computer Vision** &nbsp;·&nbsp; **Full Stack Engineering** &nbsp;·&nbsp; **DSA**
-
-</div>
-
-
+**AI / ML** &nbsp;·&nbsp; **Computer Vision** &nbsp;·&nbsp; **Full-stack Engineering** &nbsp;·&nbsp; **DSA**
 
 > **Learn deeply. Build boldly. Break things. Fix them. Ship better.**
+
+</div>
 
 ---
 
