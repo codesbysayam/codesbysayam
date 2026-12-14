@@ -10,7 +10,7 @@
         <svg
           x="0"
           y="0"
-          width="110"class="trophy-card" style="animation-delay:0ms"
+          width="110" class="trophy-card" style="animation-delay:0ms"
           height="110"
           viewBox="0 0 110 110"
           fill="none"
@@ -120,7 +120,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         <svg
           x="122"
           y="0"
-          width="110"
+          width="110" class="trophy-card" style="animation-delay:120ms"
           height="110"
           viewBox="0 0 110 110"
           fill="none"
@@ -230,7 +230,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         <svg
           x="244"
           y="0"
-          width="110"
+          width="110" class="trophy-card" style="animation-delay:240ms"
           height="110"
           viewBox="0 0 110 110"
           fill="none"
@@ -310,7 +310,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         <svg
           x="366"
           y="0"
-          width="110"
+          width="110" class="trophy-card" style="animation-delay:360ms"
           height="110"
           viewBox="0 0 110 110"
           fill="none"
