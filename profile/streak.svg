@@ -1,41 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0a2a3a"/>
-      <stop offset="100%" stop-color="#0d1117"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7dd3fc"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect x="3" y="3" width="754" height="214" rx="18" fill="url(#bg)" stroke="#38bdf8" stroke-width="2"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="38" y="48" fill="#bae6fd" font-size="18" font-weight="700">GITHUB STREAK</text>
-    <text x="38" y="77" fill="#f8fafc" font-size="30" font-weight="700">Keep the commits coming.</text>
-    <text x="38" y="104" fill="#94a3b8" font-size="15">Consistency • experimentation • shipping</text>
-    <g transform="translate(570 32)" filter="url(#glow)">
-      <path fill="#7dd3fc" d="M54 0c-5 21-24 29-24 48 0 14 10 25 25 25 18 0 30-13 30-31 0-15-10-28-24-42 1 12-2 18-8 25-2-10-1-17 1-25z"/>
-      <path fill="#0d1117" d="M57 33c-3 9-12 13-12 22 0 7 5 12 12 12 8 0 14-6 14-14 0-7-5-13-12-20 0 6-1 9-2 12z"/>
-    </g>
-    <line x1="38" y1="135" x2="722" y2="135" stroke="url(#line)" stroke-width="2" opacity=".8"/>
-    <g fill="#7dd3fc">
-      <circle cx="58" cy="166" r="7"><animate attributeName="opacity" values=".25;1;.25" dur="1.6s" repeatCount="indefinite"/></circle>
-      <circle cx="92" cy="166" r="7"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" begin=".2s" repeatCount="indefinite"/></circle>
-      <circle cx="126" cy="166" r="7"><animate attributeName="opacity" values=".45;1;.45" dur="1.6s" begin=".4s" repeatCount="indefinite"/></circle>
-      <circle cx="160" cy="166" r="7"><animate attributeName="opacity" values=".55;1;.55" dur="1.6s" begin=".6s" repeatCount="indefinite"/></circle>
-      <circle cx="194" cy="166" r="7"><animate attributeName="opacity" values=".65;1;.65" dur="1.6s" begin=".8s" repeatCount="indefinite"/></circle>
-      <circle cx="228" cy="166" r="7"><animate attributeName="opacity" values=".75;1;.75" dur="1.6s" begin="1s" repeatCount="indefinite"/></circle>
-      <circle cx="262" cy="166" r="7"><animate attributeName="opacity" values=".85;1;.85" dur="1.6s" begin="1.2s" repeatCount="indefinite"/></circle>
-    </g>
-    <text x="38" y="198" fill="#7dd3fc" font-size="13">LEARN</text>
-    <text x="110" y="198" fill="#94a3b8" font-size="13">BUILD</text>
-    <text x="182" y="198" fill="#94a3b8" font-size="13">SHIP</text>
-    <text x="255" y="198" fill="#94a3b8" font-size="13">REPEAT</text>
-    <text x="722" y="198" fill="#64748b" font-size="12" text-anchor="end">codesbysayam</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="112" viewBox="0 0 900 112" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity — learn, build, ship, repeat</title>
+<desc id="desc">Compact animated GitHub activity strip with a cyan pulse and four workflow milestones. This is a motivational visual, not a numerical streak counter.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10283a"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="2" y="2" width="896" height="108" rx="16" fill="url(#bg)" stroke="#28536c" stroke-width="1.5"/>
+<text x="28" y="31" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">GITHUB ACTIVITY</text>
+<text x="28" y="67" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="25" font-weight="700">Keep building. Keep progressing.</text>
+<text x="28" y="91" fill="#91a9bd" font-family="Arial,sans-serif" font-size="12">Consistency · experimentation · shipping</text>
+<path d="M520 56H848" stroke="#29465b" stroke-width="3" stroke-linecap="round"/>
+<path d="M520 56H848" stroke="url(#glow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="80 250"><animate attributeName="stroke-dashoffset" values="0;-330" dur="4.5s" repeatCount="indefinite"/></path>
+<g font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">
+ <g transform="translate(548 56)"><circle r="13" fill="#12364b" stroke="#38bdf8"/><path d="M-5 0l3 3 7-7" fill="none" stroke="#bae6fd" stroke-width="2" stroke-linecap="round"/><text y="34" fill="#9bdcfb">LEARN</text><circle r="18" fill="none" stroke="#7dd3fc" opacity=".4"><animate attributeName="r" values="15;21;15" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.8s" repeatCount="indefinite"/></circle></g>
+ <g transform="translate(645 56)"><circle r="13" fill="#12364b" stroke="#38bdf8"/><path d="M-5 -4h10M-5 0h7M-5 4h10" stroke="#bae6fd" stroke-width="1.7" stroke-linecap="round"/><text y="34" fill="#9bdcfb">BUILD</text></g>
+ <g transform="translate(742 56)"><circle r="13" fill="#12364b" stroke="#38bdf8"/><path d="M-5 1l4 4 7-9" fill="none" stroke="#bae6fd" stroke-width="2" stroke-linecap="round"/><text y="34" fill="#9bdcfb">SHIP</text></g>
+ <g transform="translate(839 56)"><circle r="13" fill="#12364b" stroke="#38bdf8"/><path d="M-5 -3a7 7 0 1 1-1 7M-5 -3v-4M-5 -3h4" fill="none" stroke="#bae6fd" stroke-width="1.7" stroke-linecap="round"/><text y="34" fill="#9bdcfb">REPEAT</text></g>
+</g>
+<rect x="2" y="2" width="896" height="108" rx="16" fill="none" stroke="url(#glow)" stroke-width="1" stroke-dasharray="75 1800"><animate attributeName="stroke-dashoffset" from="1875" to="0" dur="9s" repeatCount="indefinite"/></rect>
 </svg>
