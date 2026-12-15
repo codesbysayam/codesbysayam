@@ -285,27 +285,50 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 
 ## 🛠️ Tech Stack
 
-### Languages
-<p><img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css&theme=dark" alt="Languages" /></p>
+<div align="center">
 
-### Frontend
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,bootstrap,tailwind,figma&theme=dark" alt="Frontend" /></p>
+<p><sub>A practical toolkit across software engineering, AI and product development</sub></p>
 
-### Backend & Database
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,redis&theme=dark" alt="Backend and database" /></p>
+<table width="100%" border="1" bordercolor="#29475d" cellpadding="13" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
+<h3>💻 Languages</h3>
+<img height="36" src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css&theme=dark" alt="Python, Java, C, C++, JavaScript, TypeScript, HTML and CSS" />
+<br/><sub>Python · Java · C · C++ · JavaScript · TypeScript · HTML · CSS</sub>
+</td>
+<td width="50%" valign="top">
+<h3>🎨 Frontend & UI</h3>
+<img height="36" src="https://skillicons.dev/icons?i=react,nextjs,bootstrap,tailwind,figma&theme=dark" alt="React, Next.js, Bootstrap, Tailwind CSS and Figma" />
+<br/><sub>React · Next.js · Bootstrap · Tailwind CSS · Figma</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>⚙️ Backend & Databases</h3>
+<img height="36" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,redis&theme=dark" alt="Node.js, Express, MongoDB, PostgreSQL, Firebase and Redis" />
+<br/><sub>Node.js · Express · MongoDB · PostgreSQL · Firebase · Redis · SQL</sub>
+</td>
+<td width="50%" valign="top">
+<h3>🤖 AI, ML & Computer Vision</h3>
+<img height="36" src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="PyTorch and OpenCV" />
+<br/><sub>Machine Learning · Deep Learning · PyTorch · OpenCV · YOLOv8 · Object Detection · Tracking</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🧰 Developer Tools</h3>
+<img height="36" src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Git, GitHub, Visual Studio Code and Vercel" />
+<br/><sub>Git · GitHub · VS Code · Vercel</sub>
+</td>
+<td width="50%" valign="top">
+<h3>🖌️ Design & Creative</h3>
+<img height="36" src="https://skillicons.dev/icons?i=figma,canva&theme=dark" alt="Figma and Canva" />
+<br/><sub>Figma · Canva · Thumbnail Design · UI/UX</sub>
+</td>
+</tr>
+</table>
 
-### AI / ML / Computer Vision
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" alt="AI ML" />
-  <img height="46" src="https://img.shields.io/badge/YOLOv8-Computer%20Vision-7dd3fc?style=for-the-badge&labelColor=102a43&color=163a5f" alt="YOLOv8" />
-  <img height="46" src="https://img.shields.io/badge/Machine%20Learning-AI-7dd3fc?style=for-the-badge&labelColor=102a43&color=163a5f" alt="Machine Learning" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Tools" />
-  <img height="46" src="https://img.shields.io/badge/Canva-Design-7dd3fc?style=for-the-badge&logo=canva&logoColor=white&labelColor=102a43" alt="Canva" />
-</p>
+</div>
 
 ---
 
