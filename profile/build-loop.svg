@@ -1,34 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="226" viewBox="0 0 1000 226" role="img" aria-labelledby="title desc">
-<title id="title">How I build — Learn, Experiment, Build, Ship</title>
-<desc id="desc">A four-stage engineering workflow with animated connecting progress, staggered glowing nodes and concise descriptions.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">How I build</title>
+<desc id="desc">Six stages of an engineering workflow: Learn, Experiment, Build, Debug, Improve and Ship.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102235"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
- <linearGradient id="beam"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14283a"/><stop offset="1" stop-color="#0c141e"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+ <style>
+ @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+ @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+ .step{animation:enter .65s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box}
+ .s2{animation-delay:.10s}.s3{animation-delay:.20s}.s4{animation-delay:.30s}.s5{animation-delay:.40s}.s6{animation-delay:.50s}
+ .dot{animation:pulse 2.8s ease-in-out infinite}
+ @media(prefers-reduced-motion:reduce){.step,.dot{animation:none}}
+ </style>
 </defs>
-<rect x="2" y="2" width="996" height="222" rx="20" fill="url(#bg)" stroke="#29475d" stroke-width="2"/>
-<text x="30" y="36" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">THE ENGINEERING LOOP</text>
-<text x="970" y="36" fill="#8299ad" font-family="Arial,sans-serif" font-size="12" text-anchor="end">THINK CLEARLY · BUILD PRACTICALLY</text>
-<path d="M130 112H870" stroke="#29475d" stroke-width="4" stroke-linecap="round"/>
-<path d="M130 112H870" stroke="url(#beam)" stroke-width="4" stroke-linecap="round" stroke-dasharray="100 640"><animate attributeName="stroke-dashoffset" values="740;0" dur="5s" repeatCount="indefinite"/></path>
-<g font-family="Arial,sans-serif" text-anchor="middle">
- <g transform="translate(130 112)">
-  <circle r="31" fill="#12334a" stroke="#38bdf8" stroke-width="2"/><circle r="39" fill="none" stroke="#7dd3fc" opacity=".45"><animate attributeName="r" values="34;44;34" dur="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="3.6s" repeatCount="indefinite"/></circle>
-  <text y="9" font-size="25">📚</text><text y="-56" fill="#f1f5f9" font-size="19" font-weight="700">01 · LEARN</text><text y="67" fill="#9db2c5" font-size="13">Master fundamentals</text>
- </g>
- <g transform="translate(377 112)">
-  <circle r="31" fill="#12334a" stroke="#38bdf8" stroke-width="2"/><text y="9" font-size="25">🧪</text><text y="-56" fill="#f1f5f9" font-size="19" font-weight="700">02 · EXPERIMENT</text><text y="67" fill="#9db2c5" font-size="13">Test ideas & prototypes</text>
-  <circle r="35" fill="none" stroke="#7dd3fc" opacity=".28"><animate attributeName="r" values="32;40;32" dur="3.6s" begin=".8s" repeatCount="indefinite"/></circle>
- </g>
- <g transform="translate(623 112)">
-  <circle r="31" fill="#12334a" stroke="#38bdf8" stroke-width="2"/><text y="9" font-size="25">🛠️</text><text y="-56" fill="#f1f5f9" font-size="19" font-weight="700">03 · BUILD</text><text y="67" fill="#9db2c5" font-size="13">Make useful products</text>
-  <circle r="35" fill="none" stroke="#7dd3fc" opacity=".28"><animate attributeName="r" values="32;40;32" dur="3.6s" begin="1.6s" repeatCount="indefinite"/></circle>
- </g>
- <g transform="translate(870 112)">
-  <circle r="31" fill="#12334a" stroke="#38bdf8" stroke-width="2"/><text y="9" font-size="25">🚀</text><text y="-56" fill="#f1f5f9" font-size="19" font-weight="700">04 · SHIP</text><text y="67" fill="#9db2c5" font-size="13">Deploy & iterate</text>
-  <circle r="35" fill="none" stroke="#7dd3fc" opacity=".28"><animate attributeName="r" values="32;40;32" dur="3.6s" begin="2.4s" repeatCount="indefinite"/></circle>
- </g>
+<rect x="2" y="2" width="996" height="346" rx="20" fill="#0b1118" stroke="#29475d" stroke-width="2"/>
+<text x="30" y="36" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">THE ENGINEERING LOOP</text>
+<text x="970" y="36" fill="#8299ad" font-family="Arial,sans-serif" font-size="11" text-anchor="end" letter-spacing="1.4">LEARN · TEST · CREATE · ITERATE</text>
+<path d="M30 51H970" stroke="#263b4e"/>
+<g class="step">
+ <rect x="24" y="70" width="304" height="112" rx="13" fill="url(#panel)" stroke="#28516b"/>
+ <rect x="24" y="70" width="4" height="112" rx="2" fill="#38bdf8"/>
+ <circle cx="58" cy="105" r="17" fill="#12364d" stroke="#38bdf8"/><text x="58" y="111" text-anchor="middle" fill="#bae6fd" font-family="Arial,sans-serif" font-size="15" font-weight="700">01</text>
+ <text x="87" y="110" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="18" font-weight="700">LEARN</text>
+ <text x="48" y="145" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">Understand the problem.</text>
+ <text x="48" y="164" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">Strengthen the fundamentals.</text>
 </g>
-<circle r="5" fill="#e0f2fe" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" path="M130 112H870"/></circle>
-<text x="500" y="205" fill="#6f879d" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" letter-spacing="2">BREAK · DEBUG · IMPROVE · REPEAT</text>
+<g class="step s2">
+ <rect x="348" y="70" width="304" height="112" rx="13" fill="url(#panel)" stroke="#28516b"/>
+ <rect x="348" y="70" width="4" height="112" rx="2" fill="#818cf8"/>
+ <circle cx="382" cy="105" r="17" fill="#282d55" stroke="#818cf8"/><text x="382" y="111" text-anchor="middle" fill="#d7d9ff" font-family="Arial,sans-serif" font-size="15" font-weight="700">02</text>
+ <text x="411" y="110" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="18" font-weight="700">EXPERIMENT</text>
+ <text x="372" y="145" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">Test assumptions and tools.</text>
+ <text x="372" y="164" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">Prototype small, learn quickly.</text>
+</g>
+<g class="step s3">
+ <rect x="672" y="70" width="304" height="112" rx="13" fill="url(#panel)" stroke="#28516b"/>
+ <rect x="672" y="70" width="4" height="112" rx="2" fill="#34d399"/>
+ <circle cx="706" cy="105" r="17" fill="#123d36" stroke="#34d399"/><text x="706" y="111" text-anchor="middle" fill="#a7f3d0" font-family="Arial,sans-serif" font-size="15" font-weight="700">03</text>
+ <text x="735" y="110" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="18" font-weight="700">BUILD</text>
+ <text x="696" y="145" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">Turn validated ideas into</text>
+ <text x="696" y="164" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">useful, maintainable products.</text>
+</g>
+<g class="step s4">
+ <rect x="24" y="198" width="304" height="112" rx="13" fill="url(#panel)" stroke="#28516b"/>
+ <rect x="24" y="198" width="4" height="112" rx="2" fill="#f59e0b"/>
+ <circle cx="58" cy="233" r="17" fill="#443719" stroke="#f59e0b"/><text x="58" y="239" text-anchor="middle" fill="#fde68a" font-family="Arial,sans-serif" font-size="15" font-weight="700">04</text>
+ <text x="87" y="238" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="18" font-weight="700">DEBUG</text>
+ <text x="48" y="273" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">Trace root causes, test edge</text>
+ <text x="48" y="292" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">cases and fix what breaks.</text>
+</g>
+<g class="step s5">
+ <rect x="348" y="198" width="304" height="112" rx="13" fill="url(#panel)" stroke="#28516b"/>
+ <rect x="348" y="198" width="4" height="112" rx="2" fill="#c084fc"/>
+ <circle cx="382" cy="233" r="17" fill="#39234f" stroke="#c084fc"/><text x="382" y="239" text-anchor="middle" fill="#e9d5ff" font-family="Arial,sans-serif" font-size="15" font-weight="700">05</text>
+ <text x="411" y="238" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="18" font-weight="700">IMPROVE</text>
+ <text x="372" y="273" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">Refine performance, usability</text>
+ <text x="372" y="292" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">and engineering quality.</text>
+</g>
+<g class="step s6">
+ <rect x="672" y="198" width="304" height="112" rx="13" fill="url(#panel)" stroke="#28516b"/>
+ <rect x="672" y="198" width="4" height="112" rx="2" fill="#38bdf8"/>
+ <circle cx="706" cy="233" r="17" fill="#12364d" stroke="#38bdf8"/><text x="706" y="239" text-anchor="middle" fill="#bae6fd" font-family="Arial,sans-serif" font-size="15" font-weight="700">06</text>
+ <text x="735" y="238" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="18" font-weight="700">SHIP</text>
+ <text x="696" y="273" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">Deploy, gather feedback</text>
+ <text x="696" y="292" fill="#a9bdce" font-family="Arial,sans-serif" font-size="13">and keep iterating.</text>
+</g>
+<path d="M30 329H970" stroke="url(#line)" stroke-width="2" stroke-dasharray="100 840"><animate attributeName="stroke-dashoffset" values="0;-940" dur="7s" repeatCount="indefinite"/></path>
+<circle class="dot" cx="30" cy="329" r="3" fill="#7dd3fc"/>
 </svg>
