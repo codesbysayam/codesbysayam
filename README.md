@@ -224,14 +224,60 @@ A focused selection of products, research builds and engineering experiments. Ea
 
 ## 🎬 YouTube Content Creation
 
-### Technical AZ
-Technology, coding, AI and developer-focused content.
+<div align="center">
 
-### Daily Decipher — Archived
-Previously used for short-form knowledge and entertainment content.
+<img src="./profile/youtube-header.svg" width="100%" alt="Creator ecosystem: three channels with distinct perspectives" />
 
-### Obsidian Optics
-Technology, future trends, finance, psychology, motivation and perspective-changing facts.
+</div>
+
+<table width="100%" border="1" bordercolor="#29475d" cellpadding="14" cellspacing="0">
+<tr>
+<td width="30%" valign="middle">
+
+<h3>🎥 Technical AZ</h3>
+<strong>ACTIVE CHANNEL</strong>
+
+</td>
+<td valign="middle">
+
+Technology, coding, artificial intelligence and practical developer-focused content.
+
+<sub>FOCUS · TECH / PROGRAMMING / AI</sub>
+
+</td>
+</tr>
+<tr>
+<td width="30%" valign="middle">
+
+<h3>📼 Daily Decipher</h3>
+<strong>ARCHIVED</strong>
+
+</td>
+<td valign="middle">
+
+Previously used for short-form knowledge, explainers and entertainment content.
+
+<sub>STATUS · ARCHIVED CHANNEL</sub>
+
+</td>
+</tr>
+<tr>
+<td width="30%" valign="middle">
+
+<h3>🌌 Obsidian Optics</h3>
+<strong>ACTIVE CHANNEL</strong>
+
+</td>
+<td valign="middle">
+
+A perspective-led knowledge channel exploring technology and future trends, finance, psychology, motivation and facts that challenge assumptions.
+
+<sub>FOCUS · TECHNOLOGY / FINANCE / PSYCHOLOGY / IDEAS</sub>
+
+</td>
+</tr>
+</table>
+
 
 ---
 
