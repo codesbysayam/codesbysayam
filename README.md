@@ -127,84 +127,98 @@ Use testing and feedback to improve performance, usability and reliability.
 
 ## 🚀 Projects & Selected Builds
 
-A curated index of my public engineering work. Each project has a consistent visual card, a direct source link, its technology stack and a deployment link where one exists.
+<div align="center">
 
-<table>
+<img src="./profile/projects-header.svg" width="100%" alt="Animated selected engineering work banner" />
+
+</div>
+
+A focused selection of products, research builds and engineering experiments. Each entry shows what it does, the main technologies and direct project links.
+
+### Featured Builds
+
+<table border="1" bordercolor="#29475d" cellpadding="14" cellspacing="0" width="100%">
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio"><img src="./profile/showcase-portfolio.svg" width="100%" alt="Sayam-Mukherjee-Portfolio animated project showcase" /></a>
-  <p>A full-stack engineering portfolio for project case studies, credentials, writing and developer activity.</p>
-  <p><sub><strong>Personal engineering portfolio</strong></sub></p>
-  <p><sub><strong>STACK</strong> · React 19 · TypeScript · Vite · Express · Firebase · GSAP · Three.js</sub></p>
-  <p><a href="https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio">⌘ Source code ↗</a> &nbsp;·&nbsp; <a href="https://www.sayammukherjee.in">↗ Live website</a></p>
+<h3>01 · Personal Portfolio</h3>
+<p>An interactive engineering portfolio for project case studies, credentials, writing and developer activity.</p>
+<p><sub><strong>STACK</strong> · React 19 · TypeScript · Vite · Express · Firebase · GSAP · Three.js</sub></p>
+<p><a href="https://github.com/codesbysayam/Sayam-Mukherjee-Portfolio">⌘ Source Code</a><br/><a href="https://www.sayammukherjee.in">↗ Live Website</a></p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/mausam_sih-26"><img src="./profile/showcase-mausam.svg" width="100%" alt="mausam_sih-26 animated project showcase" /></a>
-  <p>Weather and environmental intelligence combining forecasts, air quality, hazard alerts, coastal conditions and agromet information.</p>
-  <p><sub><strong>Smart India Hackathon 2026 · SIH26076 · Team Algnite</strong></sub></p>
-  <p><sub><strong>STACK</strong> · React · TypeScript · Python · PostgreSQL · Geospatial</sub></p>
-  <p><a href="https://github.com/codesbysayam/mausam_sih-26">⌘ Source code ↗</a> &nbsp;·&nbsp; <a href="https://mausamgovt.vercel.app">↗ Live demo</a></p>
+<h3>02 · MAUSAM</h3>
+<p>Weather and environmental intelligence covering forecasts, air quality, hazard alerts, coastal conditions and agromet information.</p>
+<p><sub><strong>SIH 2026 · SIH26076 · Team Algnite</strong></sub><br/><sub><strong>STACK</strong> · React · TypeScript · Python · PostgreSQL · Geospatial</sub></p>
+<p><a href="https://github.com/codesbysayam/mausam_sih-26">⌘ Source Code</a><br/><a href="https://mausamgovt.vercel.app">↗ Live Demo</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/SightForge"><img src="./profile/showcase-sightforge.svg" width="100%" alt="SightForge animated project showcase" /></a>
-  <p>Real-time computer vision for person detection, pose estimation and multi-object tracking across browser and backend runtimes.</p>
-  <p><sub><strong>Computer Vision · Dual-service platform</strong></sub></p>
-  <p><sub><strong>STACK</strong> · Next.js · TypeScript · FastAPI · YOLOv8 · ByteTrack · PostgreSQL</sub></p>
-  <p><a href="https://github.com/codesbysayam/SightForge">⌘ Source code ↗</a> &nbsp;·&nbsp; <a href="https://sightforge-yolov8.vercel.app/">↗ Live demo</a></p>
+<h3>03 · SightForge — YOLOv8 Computer Vision</h3>
+<p>A real-time vision pipeline for person detection, pose estimation and multi-object tracking across browser and backend runtimes.</p>
+<p><sub><strong>STACK</strong> · Next.js · TypeScript · FastAPI · YOLOv8 · ByteTrack · PostgreSQL</sub></p>
+<p><a href="https://github.com/codesbysayam/SightForge">⌘ Source Code</a><br/><a href="https://sightforge-yolov8.vercel.app/">↗ Live Demo</a></p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/Memory-in-Motion"><img src="./profile/showcase-memory-in-motion.svg" width="100%" alt="Memory-in-Motion animated project showcase" /></a>
-  <p>An interactive research lab exploring fixed-size recurrent memory, fast weights, interference and forgetting in in-context learning.</p>
-  <p><sub><strong>DataForge 2026 · KDAG, IIT Kharagpur · Finalist</strong></sub></p>
-  <p><sub><strong>STACK</strong> · React · TypeScript · D3.js · Python · BDH</sub></p>
-  <p><a href="https://github.com/codesbysayam/Memory-in-Motion">⌘ Source code ↗</a> &nbsp;·&nbsp; <a href="https://memoryinmotion.vercel.app">↗ Live demo</a></p>
+<h3>04 · MEMORY IN MOTION</h3>
+<p>An interactive research lab studying fixed-size recurrent memory, fast weights, interference and forgetting in in-context learning.</p>
+<p><sub><strong>DataForge 2026 · KDAG, IIT Kharagpur · Finalist</strong></sub><br/><sub><strong>STACK</strong> · React · TypeScript · D3.js · Python · BDH</sub></p>
+<p><a href="https://github.com/codesbysayam/Memory-in-Motion">⌘ Source Code</a><br/><a href="https://memoryinmotion.vercel.app">↗ Live Demo</a></p>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/Operon"><img src="./profile/showcase-operon.svg" width="100%" alt="Operon animated project showcase" /></a>
-  <p>A multi-agent operations platform that routes departmental tasks through human approval gates and auditable state transitions.</p>
-  <p><sub><strong>Deploy or Die · HowToAlgo × GDG on Campus KIIT · Team NEXUS</strong></sub></p>
-  <p><sub><strong>STACK</strong> · TypeScript · React · Node.js · Express · Multi-Agent AI</sub></p>
-  <p><a href="https://github.com/codesbysayam/Operon">⌘ Source code ↗</a> &nbsp;·&nbsp; <a href="https://operonpro.vercel.app">↗ Live demo</a></p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/AXIOM"><img src="./profile/showcase-axiom.svg" width="100%" alt="AXIOM animated project showcase" /></a>
-  <p>An agent operations control plane built around policy boundaries, sandbox simulation, human approvals and audit trails.</p>
-  <p><sub><strong>WCC Launchpad 30</strong></sub></p>
-  <p><sub><strong>STACK</strong> · TypeScript · React · Policy Engine · Sandbox Simulation · Audit Chain</sub></p>
-  <p><a href="https://github.com/codesbysayam/AXIOM">⌘ Source code ↗</a> &nbsp;·&nbsp; <a href="https://axiomwcc.vercel.app">↗ Live demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/inkloom"><img src="./profile/showcase-inkloom.svg" width="100%" alt="inkloom animated project showcase" /></a>
-  <p>A construction-based logo workflow connecting brand analysis, typography, symbol construction and composition rules.</p>
-  <p><sub><strong>Early access · Logo generation is not live yet</strong></sub></p>
-  <p><sub><strong>STACK</strong> · TypeScript · React · PostgreSQL · Docker</sub></p>
-  <p><a href="https://github.com/codesbysayam/inkloom">⌘ Source code ↗</a> &nbsp;·&nbsp; <a href="https://inkloom.art">↗ Early access</a></p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/CAMPUSCONNECT_1273"><img src="./profile/showcase-campus-connect.svg" width="100%" alt="CAMPUSCONNECT_1273 animated project showcase" /></a>
-  <p>A college event-management app with event discovery, search, registration, capacity checks and organizer tools.</p>
-  <p><sub><strong>Demo deployed · Current implementation uses seeded in-memory data</strong></sub></p>
-  <p><sub><strong>STACK</strong> · Next.js · TypeScript · React · Vitest</sub></p>
-  <p><a href="https://github.com/codesbysayam/CAMPUSCONNECT_1273">⌘ Source code ↗</a> &nbsp;·&nbsp; <a href="https://campusconnect1273.vercel.app/">↗ Live demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/codesbysayam/sayam-solves"><img src="./profile/showcase-sayam-solves.svg" width="100%" alt="sayam-solves animated project showcase" /></a>
-  <p>A growing archive of LeetCode solutions and structured practice in algorithms and data structures.</p>
-  <p><sub><strong>Source repository · No separate live application</strong></sub></p>
-  <p><sub><strong>STACK</strong> · C++ · DSA · Dynamic Programming · Binary Search</sub></p>
-  <p><a href="https://github.com/codesbysayam/sayam-solves">⌘ Source code ↗</a> &nbsp;·&nbsp; <sub>Live app not available</sub></p>
-</td>
-<td width="50%"></td>
 </tr>
 </table>
+
+### More Builds
+
+<table border="1" bordercolor="#29475d" cellpadding="14" cellspacing="0" width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>05 · Operon</h3>
+<p>A multi-agent operations platform routing departmental tasks through human approval gates and auditable state transitions.</p>
+<p><sub><strong>STACK</strong> · TypeScript · React · Node.js · Express · Multi-Agent AI</sub></p>
+<p><a href="https://github.com/codesbysayam/Operon">⌘ Source Code</a><br/><a href="https://operonpro.vercel.app">↗ Live Demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>06 · AXIOM</h3>
+<p>An agent operations control plane built around policy boundaries, sandbox simulation, human approvals and audit trails.</p>
+<p><sub><strong>WCC Launchpad 30</strong></sub><br/><sub><strong>STACK</strong> · TypeScript · React · Policy Engine · Sandbox Simulation</sub></p>
+<p><a href="https://github.com/codesbysayam/AXIOM">⌘ Source Code</a><br/><a href="https://axiomwcc.vercel.app">↗ Live Demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>07 · Inkloom</h3>
+<p>A construction-based logo workflow connecting brand analysis, typography, symbol construction and composition rules.</p>
+<p><sub><strong>STATUS</strong> · Early access; logo generation is not live yet</sub><br/><sub><strong>STACK</strong> · TypeScript · React · PostgreSQL · Docker</sub></p>
+<p><a href="https://github.com/codesbysayam/inkloom">⌘ Source Code</a><br/><a href="https://inkloom.art">↗ Early Access</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>08 · Campus Connect</h3>
+<p>A college event-management app with event discovery, search, registration, capacity checks and organizer tools.</p>
+<p><sub><strong>STATUS</strong> · Demo uses seeded in-memory data</sub><br/><sub><strong>STACK</strong> · Next.js · TypeScript · React · Vitest</sub></p>
+<p><a href="https://github.com/codesbysayam/CAMPUSCONNECT_1273">⌘ Source Code</a><br/><a href="https://campusconnect1273.vercel.app/">↗ Live Demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>09 · Sayam Solves</h3>
+<p>A growing archive of LeetCode solutions and structured practice in algorithms and data structures.</p>
+<p><sub><strong>STACK</strong> · C++ · DSA · Dynamic Programming · Binary Search</sub></p>
+<p><a href="https://github.com/codesbysayam/sayam-solves">⌘ Source Repository</a><br/><sub>Standalone live application not available</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3>More work in progress</h3>
+<p>New experiments and engineering projects are added as they reach a useful, presentable stage.</p>
+<p><a href="https://github.com/codesbysayam?tab=repositories">↗ Browse all repositories</a></p>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/codesbysayam?tab=repositories">EXPLORE ALL REPOSITORIES ↗</a>
+
+</div>
 
 ---
 
