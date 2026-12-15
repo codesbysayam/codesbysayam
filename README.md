@@ -437,64 +437,13 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 
 <div align="center">
 
-<img src="./profile/build-loop.svg" width="100%" alt="Animated engineering workflow: Learn, Experiment, Build, Ship" />
+<img src="./profile/build-loop.svg" width="100%" alt="Six-stage animated engineering workflow: Learn, Experiment, Build, Debug, Improve and Ship" />
 
 </div>
 
-### 🧭 The Process Behind Each Build
-
-<table>
-<tr>
-<td width="33%" align="left" valign="top">
-
-**01 · 📚 LEARN**
-
-Understand the problem, strengthen fundamentals and identify constraints.
-
-</td>
-<td width="33%" align="left" valign="top">
-
-**02 · 🧪 EXPERIMENT**
-
-Explore tools, test assumptions and prototype the smallest useful solution.
-
-</td>
-<td width="33%" align="left" valign="top">
-
-**03 · 🛠️ BUILD**
-
-Turn validated ideas into functional, responsive and maintainable products.
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="left" valign="top">
-
-**04 · 🐛 DEBUG**
-
-Find root causes, test edge cases and fix what breaks.
-
-</td>
-<td width="33%" align="left" valign="top">
-
-**05 · 📈 IMPROVE**
-
-Refine performance, usability, reliability and implementation quality.
-
-</td>
-<td width="33%" align="left" valign="top">
-
-**06 · 🚀 SHIP**
-
-Deploy, document, learn from feedback and keep iterating.
-
-</td>
-</tr>
-</table>
-
 <div align="center">
 
-*The goal isn't to know everything. It's to keep getting better at building.*
+<sub>Understand the problem → test ideas → build useful systems → debug → improve → ship.</sub>
 
 </div>
 
