@@ -28,7 +28,13 @@
 
 <div align="center">
 
-[ABOUT](#about) &nbsp;·&nbsp; [PROJECTS](#projects) &nbsp;·&nbsp; [STACK](#stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#achievements) &nbsp;·&nbsp; [STATS](#stats) &nbsp;·&nbsp; [CONNECT](#connect)
+<img src="./profile/developer-snapshot.svg" width="100%" alt="Animated developer snapshot: degree, CGPA, graduation and engineering interests" />
+
+</div>
+
+<div align="center">
+
+[ABOUT](#about) &nbsp;·&nbsp; [PROJECTS](#projects) &nbsp;·&nbsp; [STACK](#stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#achievements) &nbsp;·&nbsp; [STATS](#stats) &nbsp;·&nbsp; [CONNECT](#connect) &nbsp;·&nbsp; [PROJECTS](#projects) &nbsp;·&nbsp; [STACK](#stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#achievements) &nbsp;·&nbsp; [STATS](#stats) &nbsp;·&nbsp; [CONNECT](#connect)
 
 </div>
 
@@ -133,7 +139,17 @@ Use testing and feedback to improve performance, usability and reliability.
 
 </div>
 
-A focused selection of products, research builds and engineering experiments. Each entry shows what it does, the main technologies and direct project links.
+A curated engineering portfolio — from deployed products to research prototypes. Each build includes its purpose, technical direction and direct source / demo links.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/FEATURED_BUILDS-04-0d3347?style=flat-square&labelColor=0a2a3a&color=7dd3fc" alt="Four featured builds" />
+&nbsp;
+<img src="https://img.shields.io/badge/RESEARCH_%26_PRODUCT_ENGINEERING-AI%20%2F%20ML-0d3347?style=flat-square&labelColor=0a2a3a&color=7dd3fc" alt="Research and product engineering" />
+&nbsp;
+<a href="https://github.com/codesbysayam?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL_REPOSITORIES-0d3347?style=flat-square&labelColor=0a2a3a&color=7dd3fc" alt="Explore all repositories" /></a>
+
+</div>
 
 ### Featured Builds
 
