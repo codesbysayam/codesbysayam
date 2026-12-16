@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="176" viewBox="0 0 1100 176" role="img" aria-labelledby="t d">
+<title id="t">Developer snapshot — Sayam Mukherjee</title><desc id="d">A compact dashboard showing degree, first-year CGPA, graduation year and engineering interests.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10263a"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+ <linearGradient id="glow"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+ <style>@keyframes sweep{from{transform:translateX(-240px)}to{transform:translateX(1100px)}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}.sweep{animation:sweep 7s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.sweep,.pulse{animation:none}}</style>
+</defs>
+<rect x="2" y="2" width="1096" height="172" rx="18" fill="url(#bg)" stroke="#29475d" stroke-width="2"/>
+<text x="28" y="31" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">DEVELOPER SNAPSHOT</text>
+<text x="1070" y="31" fill="#8ba5b9" font-family="Arial,sans-serif" font-size="10" text-anchor="end" letter-spacing="1.4">LEARN · ENGINEER · SHIP</text>
+<path d="M28 43H1072" stroke="#29475d"/>
+<g font-family="Arial,sans-serif">
+ <g transform="translate(28 62)"><text fill="#91a9bd" font-size="10" font-weight="700" letter-spacing="1.5">DEGREE</text><text y="31" fill="#f1f5f9" font-size="20" font-weight="700">B.Tech CSE</text><text y="52" fill="#a9bdce" font-size="13">Artificial Intelligence &amp; ML</text></g>
+ <path d="M285 59V143" stroke="#29475d"/>
+ <g transform="translate(316 62)"><text fill="#91a9bd" font-size="10" font-weight="700" letter-spacing="1.5">FIRST-YEAR CGPA</text><text y="39" fill="#7dd3fc" font-size="32" font-weight="700">9.06<tspan fill="#a9bdce" font-size="14"> / 10</tspan></text><text y="59" fill="#a9bdce" font-size="12">Academic performance</text></g>
+ <path d="M545 59V143" stroke="#29475d"/>
+ <g transform="translate(576 62)"><text fill="#91a9bd" font-size="10" font-weight="700" letter-spacing="1.5">GRADUATION</text><text y="39" fill="#f1f5f9" font-size="32" font-weight="700">2029</text><text y="59" fill="#a9bdce" font-size="12">KIIT University · Bhubaneswar</text></g>
+ <path d="M805 59V143" stroke="#29475d"/>
+ <g transform="translate(836 62)"><text fill="#91a9bd" font-size="10" font-weight="700" letter-spacing="1.5">ENGINEERING INTERESTS</text><text y="29" fill="#f1f5f9" font-size="15" font-weight="700">AI / ML · Computer Vision</text><text y="51" fill="#f1f5f9" font-size="15" font-weight="700">Full-stack · DSA</text><circle class="pulse" cx="7" cy="70" r="4" fill="#34d399"/><text x="19" y="74" fill="#9db2c5" font-size="11">Building and learning</text></g>
+</g>
+<rect class="sweep" x="0" y="169" width="240" height="3" fill="url(#glow)"/>
+</svg>
