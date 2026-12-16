@@ -34,7 +34,7 @@
 
 <div align="center">
 
-[ABOUT](#about) &nbsp;·&nbsp; [PROJECTS](#projects) &nbsp;·&nbsp; [STACK](#stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#achievements) &nbsp;·&nbsp; [STATS](#stats) &nbsp;·&nbsp; [CONNECT](#connect) &nbsp;·&nbsp; [PROJECTS](#projects) &nbsp;·&nbsp; [STACK](#stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#achievements) &nbsp;·&nbsp; [STATS](#stats) &nbsp;·&nbsp; [CONNECT](#connect)
+[ABOUT](#about) &nbsp;·&nbsp; [PROJECTS](#projects) &nbsp;·&nbsp; [STACK](#stack) &nbsp;·&nbsp; [ACHIEVEMENTS](#achievements) &nbsp;·&nbsp; [STATS](#stats) &nbsp;·&nbsp; [CONNECT](#connect)
 
 </div>
 
@@ -43,6 +43,12 @@
 <a id="about"></a>
 
 ## 🧑‍💻 Who I Am
+
+<div align="center">
+
+<img src="./profile/rails/about.svg" width="100%" alt="Animated motion rail: Who I Am" />
+
+</div>
 
 <div align="center">
 
@@ -132,6 +138,12 @@ Use testing and feedback to improve performance, usability and reliability.
 <a id="projects"></a>
 
 ## 🚀 Projects & Selected Builds
+
+<div align="center">
+
+<img src="./profile/rails/projects.svg" width="100%" alt="Animated motion rail: Projects and selected builds" />
+
+</div>
 
 <div align="center">
 
@@ -242,6 +254,12 @@ A curated engineering portfolio — from deployed products to research prototype
 
 <div align="center">
 
+<img src="./profile/rails/youtube.svg" width="100%" alt="Animated motion rail: YouTube content creation" />
+
+</div>
+
+<div align="center">
+
 <img src="./profile/youtube-header.svg" width="100%" alt="Creator ecosystem: three channels with distinct perspectives" />
 
 </div>
@@ -303,6 +321,12 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 
 <div align="center">
 
+<img src="./profile/rails/stack.svg" width="100%" alt="Animated motion rail: Technology stack" />
+
+</div>
+
+<div align="center">
+
 <p><sub>A practical toolkit across software engineering, AI and product development</sub></p>
 
 <table width="100%" border="1" bordercolor="#29475d" cellpadding="13" cellspacing="0">
@@ -350,6 +374,12 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 
 ## 🧠 Technical Strengths
 
+<div align="center">
+
+<img src="./profile/rails/strengths.svg" width="100%" alt="Animated motion rail: Technical strengths" />
+
+</div>
+
 | Domain | Technologies / Focus |
 |---|---|
 | 🤖 AI | Artificial Intelligence · Generative AI |
@@ -366,6 +396,12 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 ---
 
 ## 💼 What I Do
+
+<div align="center">
+
+<img src="./profile/rails/services.svg" width="100%" alt="Animated motion rail: What I do" />
+
+</div>
 
 ### 💻 Software & AI
 - AI / ML development
@@ -392,6 +428,12 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 
 <div align="center">
 
+<img src="./profile/rails/awards.svg" width="100%" alt="Animated motion rail: Achievements and highlights" />
+
+</div>
+
+<div align="center">
+
 <img src="./profile/achievements.svg" width="100%" alt="Animated achievements: DataForge finalist, Technex finalist, Toycathon Top 15 finalist, Smart India Hackathon software track and table tennis milestones" />
 
 </div>
@@ -401,6 +443,12 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 <a id="stats"></a>
 
 ## 📊 GitHub Overview
+
+<div align="center">
+
+<img src="./profile/rails/overview.svg" width="100%" alt="Animated motion rail: GitHub overview" />
+
+</div>
 
 <div align="center">
 
@@ -424,6 +472,12 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 ## 🏆 GitHub Achievements
 
 <div align="center">
+
+<img src="./profile/rails/trophies.svg" width="100%" alt="Animated motion rail: GitHub achievements" />
+
+</div>
+
+<div align="center">
   <img src="./profile/trophy.svg" alt="GitHub Trophies" />
 </div>
 
@@ -432,12 +486,24 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 ## 📈 Contribution Graph
 
 <div align="center">
+
+<img src="./profile/rails/graph.svg" width="100%" alt="Animated motion rail: Contribution graph" />
+
+</div>
+
+<div align="center">
   <img width="100%" src="./profile/activity-graph.svg" alt="GitHub Contribution Activity Graph" />
 </div>
 
 ---
 
 ## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="./profile/rails/snake.svg" width="100%" alt="Animated motion rail: Contribution snake" />
+
+</div>
 
 <div align="center">
   <picture>
@@ -450,6 +516,12 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 ---
 
 ## 🔁 How I Build
+
+<div align="center">
+
+<img src="./profile/rails/build.svg" width="100%" alt="Animated motion rail: How I build" />
+
+</div>
 
 <div align="center">
 
@@ -468,6 +540,12 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 <a id="connect"></a>
 
 ## 🤝 Let's Connect
+
+<div align="center">
+
+<img src="./profile/rails/connect.svg" width="100%" alt="Animated motion rail: Let's connect" />
+
+</div>
 
 <div align="center">
 
