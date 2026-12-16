@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="54" viewBox="0 0 1000 54" role="img" aria-labelledby="title desc">
+<title id="title">ACHIEVEMENTS &amp; HIGHLIGHTS</title><desc id="desc">Animated cyan motion rail for achievements &amp; highlights.</desc>
+<defs><linearGradient id="rail"><stop stop-color="fbbf24" stop-opacity="0"/><stop offset=".5" stop-color="fbbf24"/><stop offset="1" stop-color="fbbf24" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="52" rx="12" fill="#0d1722" stroke="#203b50"/>
+<text x="20" y="21" fill="#7894aa" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="2">07 / MILESTONES</text>
+<text x="20" y="39" fill="#e5f3fc" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">ACHIEVEMENTS &amp; HIGHLIGHTS</text>
+<path d="M320 28H970" stroke="#203b50" stroke-width="2"/>
+<path d="M320 28H970" stroke="url(#rail)" stroke-width="2" stroke-linecap="round" stroke-dasharray="90 560">
+<animate attributeName="stroke-dashoffset" values="650;0" dur="6s" repeatCount="indefinite"/>
+</path>
+<circle cy="28" r="4" fill="fbbf24"><animate attributeName="cx" values="320;970;320" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".45;1;.45" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="970" cy="28" r="2.5" fill="fbbf24" opacity=".7"><animate attributeName="r" values="2.5;4;2.5" dur="2.5s" repeatCount="indefinite"/></circle>
+</svg>
