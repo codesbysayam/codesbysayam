@@ -52,8 +52,6 @@
 
 <div align="center">
 
-*AI & ML student · Full-stack builder · Computer vision enthusiast*
-
 <img src="./profile/about-builder.svg" width="100%" alt="Animated illustration: curious by nature, builder by practice" />
 
 </div>
