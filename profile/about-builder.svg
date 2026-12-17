@@ -1,54 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
-<title id="t">Sayam Mukherjee — builder profile</title>
-<desc id="d">Animated dark interface illustration showing a developer building AI and full-stack projects, surrounded by code panels and connected workflow nodes.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<title id="title">Sayam Mukherjee — curious by nature, builder by practice</title>
+<desc id="desc">A compact animated developer profile showing AI, computer vision and full-stack engineering interests, with a clearly separated code editor and a learn, experiment, build workflow.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111c2b"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
- <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1a2b40"/><stop offset="1" stop-color="#101b29"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d2b"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b2c40"/><stop offset="1" stop-color="#101b29"/></linearGradient>
+ <clipPath id="editorClip"><rect x="610" y="91" width="330" height="202" rx="14"/></clipPath>
 </defs>
-<rect x="2" y="2" width="996" height="356" rx="22" fill="url(#bg)" stroke="#294155" stroke-width="2"/>
-<circle cx="790" cy="160" r="132" fill="#1d4ed8" opacity=".08"><animate attributeName="r" values="126;138;126" dur="7s" repeatCount="indefinite"/></circle>
-<path d="M35 62H965" stroke="#294155"/>
+<rect x="2" y="2" width="996" height="356" rx="23" fill="url(#bg)" stroke="#294155" stroke-width="2"/>
+<circle cx="805" cy="180" r="140" fill="#1d4ed8" opacity=".07"><animate attributeName="r" values="132;145;132" dur="8s" repeatCount="indefinite"/></circle>
+<path d="M34 64H966" stroke="#294155"/>
 <circle cx="38" cy="32" r="5" fill="#7dd3fc"/><circle cx="56" cy="32" r="5" fill="#64748b"/><circle cx="74" cy="32" r="5" fill="#64748b"/>
 <text x="98" y="37" fill="#8da6bc" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">BUILD LOG  /  SAYAM MUKHERJEE</text>
-<text x="48" y="121" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="34" font-weight="700">Curious by nature.</text>
-<text x="48" y="163" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="34" font-weight="700">Builder by practice.</text>
-<text x="50" y="204" fill="#b9c9d8" font-family="Arial,sans-serif" font-size="16">AI / ML · Computer Vision · Full-stack Engineering</text>
-<text x="50" y="236" fill="#8198ad" font-family="Arial,sans-serif" font-size="14">From rough idea to tested, usable product.</text>
-<g transform="translate(50 278)" font-family="Arial,sans-serif" font-size="12" font-weight="700">
- <rect width="105" height="28" rx="14" fill="#15344a" stroke="#285b78"/><text x="52" y="18" fill="#9bdcfb" text-anchor="middle">LEARN</text>
- <path d="M112 14h20m-5 -5 5 5 -5 5" fill="none" stroke="#5b7890"/>
- <rect x="140" width="120" height="28" rx="14" fill="#15344a" stroke="#285b78"/><text x="200" y="18" fill="#9bdcfb" text-anchor="middle">EXPERIMENT</text>
- <path d="M267 14h20m-5 -5 5 5 -5 5" fill="none" stroke="#5b7890"/>
- <rect x="295" width="95" height="28" rx="14" fill="#15344a" stroke="#285b78"/><text x="342" y="18" fill="#9bdcfb" text-anchor="middle">BUILD</text>
+<text x="48" y="127" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="35" font-weight="700">Curious by nature.</text>
+<text x="48" y="170" fill="url(#cyan)" font-family="Arial,sans-serif" font-size="35" font-weight="700">Builder by practice.</text>
+<text x="50" y="211" fill="#c4d3e0" font-family="Arial,sans-serif" font-size="16">AI / ML · Computer Vision · Full-stack Engineering</text>
+<text x="50" y="241" fill="#8198ad" font-family="Arial,sans-serif" font-size="14">From rough idea to tested, usable product.</text>
+<g transform="translate(50 282)" font-family="Arial,sans-serif" font-size="12" font-weight="700">
+ <rect width="105" height="29" rx="14.5" fill="#15344a" stroke="#34708f"/><text x="52.5" y="19" fill="#b5e8ff" text-anchor="middle">LEARN</text>
+ <path d="M113 14.5h20m-5 -5 5 5 -5 5" fill="none" stroke="#6e8da5" stroke-width="1.5"/>
+ <rect x="142" width="120" height="29" rx="14.5" fill="#15344a" stroke="#34708f"/><text x="202" y="19" fill="#b5e8ff" text-anchor="middle">EXPERIMENT</text>
+ <path d="M270 14.5h20m-5 -5 5 5 -5 5" fill="none" stroke="#6e8da5" stroke-width="1.5"/>
+ <rect x="299" width="95" height="29" rx="14.5" fill="#15344a" stroke="#34708f"/><text x="346.5" y="19" fill="#b5e8ff" text-anchor="middle">BUILD</text>
 </g>
-<!-- floating code windows -->
-<g transform="translate(590 91)">
- <rect width="335" height="190" rx="13" fill="url(#panel)" stroke="#35536d"/>
- <path d="M0 38H335" stroke="#35536d"/>
- <circle cx="19" cy="19" r="4" fill="#fb7185"/><circle cx="34" cy="19" r="4" fill="#fbbf24"/><circle cx="49" cy="19" r="4" fill="#34d399"/>
- <text x="70" y="23" fill="#8ea8bd" font-family="monospace" font-size="11">product.tsx</text>
- <g font-family="monospace" font-size="13">
-  <text x="20" y="68" fill="#c4b5fd">const</text><text x="65" y="68" fill="#e2e8f0"> build = </text><text x="129" y="68" fill="#7dd3fc">async</text><text x="181" y="68" fill="#e2e8f0"> () =&gt; {</text>
-  <text x="36" y="96" fill="#94a3b8"> // turn ideas into systems</text>
-  <text x="36" y="124" fill="#7dd3fc"> await</text><text x="85" y="124" fill="#e2e8f0"> experiment();</text>
-  <text x="36" y="152" fill="#7dd3fc"> await</text><text x="85" y="152" fill="#e2e8f0"> ship();</text>
-  <text x="20" y="176" fill="#c4b5fd">};</text>
+<g>
+ <rect x="610" y="91" width="330" height="202" rx="14" fill="url(#panel)" stroke="#42617b" stroke-width="1.2"/>
+ <g clip-path="url(#editorClip)">
+  <path d="M610 130H940" stroke="#35536d"/>
+  <rect x="610" y="91" width="330" height="39" fill="#1b2b3e"/>
+  <circle cx="630" cy="110" r="4" fill="#fb7185"/><circle cx="646" cy="110" r="4" fill="#fbbf24"/><circle cx="662" cy="110" r="4" fill="#34d399"/>
+  <text x="682" y="114" fill="#9db4c8" font-family="monospace" font-size="11">product.tsx</text>
+  <g font-family="monospace" font-size="13">
+   <text x="632" y="160" fill="#c4b5fd">const</text><text x="677" y="160" fill="#e2e8f0"> build = </text><text x="741" y="160" fill="#7dd3fc">async</text><text x="793" y="160" fill="#e2e8f0"> () =&gt; {</text>
+   <text x="648" y="190" fill="#94a3b8">// turn ideas into systems</text>
+   <text x="648" y="220" fill="#7dd3fc">await</text><text x="697" y="220" fill="#e2e8f0"> experiment();</text>
+   <text x="648" y="250" fill="#7dd3fc">await</text><text x="697" y="250" fill="#e2e8f0"> ship();</text>
+   <text x="632" y="278" fill="#c4b5fd">};</text>
+  </g>
  </g>
- <rect x="20" y="184" width="2" height="2" fill="#7dd3fc"/>
 </g>
-<g transform="translate(540 117)">
- <rect width="34" height="34" rx="10" fill="#153b55" stroke="#4c9ac5"/>
- <path d="M10 11h14M10 17h9M10 23h12" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round"/>
- <animateTransform attributeName="transform" type="translate" values="540 117;540 108;540 117" dur="4s" repeatCount="indefinite"/>
+<g transform="translate(928 92)">
+ <circle r="21" fill="#173b54" stroke="#62b6df" stroke-width="1.3"/>
+ <path d="M-8 0l5 5 11 -12" fill="none" stroke="#8bdcff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <animateTransform attributeName="transform" type="translate" values="928 92;928 87;928 92" dur="4s" repeatCount="indefinite"/>
 </g>
-<g transform="translate(880 112)">
- <circle cx="0" cy="0" r="22" fill="#173b54" stroke="#4b91b8"/>
- <path d="M-8 0l5 5 11 -12" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
- <animate attributeName="opacity" values=".65;1;.65" dur="3s" repeatCount="indefinite"/>
-</g>
-<path d="M555 210 C520 235 550 290 590 290" fill="none" stroke="#3b82f6" stroke-opacity=".55" stroke-dasharray="4 7"><animate attributeName="stroke-dashoffset" values="0;-44" dur="3s" repeatCount="indefinite"/></path>
-<g transform="translate(920 312)" filter="url(#glow)"><circle r="4" fill="#7dd3fc"><animate attributeName="r" values="3;6;3" dur="2.2s" repeatCount="indefinite"/></circle></g>
-<text x="950" y="334" text-anchor="end" fill="#60788d" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">THINK · MAKE · ITERATE</text>
+<path d="M575 205C550 226 560 266 590 278" fill="none" stroke="#3b82f6" stroke-opacity=".6" stroke-dasharray="4 7"><animate attributeName="stroke-dashoffset" values="0;-44" dur="3s" repeatCount="indefinite"/></path>
+<text x="950" y="333" text-anchor="end" fill="#60788d" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">THINK · MAKE · ITERATE</text>
+<path d="M48 344H952" stroke="#1d3447" stroke-width="1"/>
+<path d="M48 344H250" stroke="url(#cyan)" stroke-width="2" stroke-linecap="round" stroke-dasharray="50 160"><animate attributeName="stroke-dashoffset" values="0;-210" dur="5s" repeatCount="indefinite"/></path>
 </svg>
