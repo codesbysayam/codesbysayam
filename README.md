@@ -17,6 +17,16 @@
 <a href="https://www.sayammukherjee.in"><img src="https://img.shields.io/badge/Portfolio-Explore-102235?style=flat-square&logo=google-chrome&logoColor=7dd3fc" alt="Portfolio" /></a>
 <a href="mailto:sayammukherjee1506@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-102235?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="Email" /></a>
 
+<br/><br/>
+
+<a href="#about"><img src="https://img.shields.io/badge/01-ABOUT-17334a?style=flat-square&labelColor=102235" alt="About section" /></a>
+<a href="#academic-profile"><img src="https://img.shields.io/badge/02-EDUCATION-17334a?style=flat-square&labelColor=102235" alt="Education section" /></a>
+<a href="#selected-projects"><img src="https://img.shields.io/badge/03-PROJECTS-17334a?style=flat-square&labelColor=102235" alt="Projects section" /></a>
+<a href="#technical-toolkit"><img src="https://img.shields.io/badge/04-TECH_STACK-17334a?style=flat-square&labelColor=102235" alt="Tech stack section" /></a>
+<a href="#achievements--activities"><img src="https://img.shields.io/badge/05-ACHIEVEMENTS-17334a?style=flat-square&labelColor=102235" alt="Achievements section" /></a>
+<a href="#stats"><img src="https://img.shields.io/badge/06-ACTIVITY-17334a?style=flat-square&labelColor=102235" alt="GitHub activity section" /></a>
+<a href="#connect"><img src="https://img.shields.io/badge/07-CONTACT-17334a?style=flat-square&labelColor=102235" alt="Contact section" /></a>
+
 </div>
 
 <div align="center">
