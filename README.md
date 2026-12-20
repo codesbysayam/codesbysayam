@@ -34,6 +34,10 @@ I'm **Sayam Mukherjee**, a Computer Science undergraduate at **KIIT University**
 My areas of interest include **Artificial Intelligence, Machine Learning, Computer Vision, Full-stack Development and Data Structures & Algorithms**. I’m particularly interested in the intersection of intelligent systems and reliable product engineering.
 
 <div align="center">
+<img src="./profile/current-focus.svg" width="100%" alt="Animated current engineering focus across AI, computer vision, full-stack development and engineering quality" />
+</div>
+
+<div align="center">
 
 <img src="./profile/rails/about.svg" width="100%" alt="Animated about section divider" />
 
