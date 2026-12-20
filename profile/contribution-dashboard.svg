@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="154" viewBox="0 0 1000 154" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity and engineering footprint</title>
+<desc id="desc">Animated cyan and blue activity dashboard header. Live numerical activity is shown in the linked GitHub cards and contribution graph below.</desc>
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102235"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".48" stop-color="#7dd3fc"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1.5" y="1.5" width="997" height="151" rx="18" fill="url(#panel)" stroke="#28516b" stroke-width="1.5"/>
+<path d="M26 35H974" stroke="#233b50" stroke-width="1"/>
+<circle cx="31" cy="25" r="4.5" fill="#7dd3fc"><animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="47" cy="25" r="4.5" fill="#54748d"/>
+<circle cx="63" cy="25" r="4.5" fill="#54748d"/>
+<text x="86" y="29" fill="#9ab5c9" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">ENGINEERING ACTIVITY / CODESBYSAYAM</text>
+<text x="32" y="82" fill="#f1f7fc" font-family="Arial,sans-serif" font-size="29" font-weight="700">Proof of work, not vanity metrics.</text>
+<text x="33" y="111" fill="#a8c3d7" font-family="Arial,sans-serif" font-size="13">Code · experiments · documentation · open-source contributions</text>
+<g transform="translate(765 78)" fill="none" stroke-linecap="round">
+  <path d="M0 0L48 -23L96 0L144 -23L192 0" stroke="#25465e" stroke-width="2"/>
+  <path d="M0 0L48 -23L96 0L144 -23L192 0" stroke="url(#accent)" stroke-width="3" stroke-dasharray="32 260" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="0;-292" dur="5s" repeatCount="indefinite"/></path>
+  <g fill="#102b40" stroke="#7dd3fc" stroke-width="2">
+    <circle cx="0" cy="0" r="6"/><circle cx="48" cy="-23" r="6"/><circle cx="96" cy="0" r="6"/><circle cx="144" cy="-23" r="6"/><circle cx="192" cy="0" r="6"/>
+  </g>
+  <circle cx="96" cy="0" r="12" stroke="#7dd3fc" opacity=".45"><animate attributeName="r" values="9;17;9" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="3s" repeatCount="indefinite"/></circle>
+</g>
+<path d="M32 137H968" stroke="#1e3c52" stroke-width="2"/>
+<path d="M32 137H968" stroke="url(#accent)" stroke-width="2"><animate attributeName="stroke-dasharray" values="0 936;260 676;0 936" dur="6s" repeatCount="indefinite"/></path>
+</svg>
