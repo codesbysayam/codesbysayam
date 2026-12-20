@@ -1,0 +1,74 @@
+name: Profile Quality Checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'profile/**/*.svg'
+      - 'profile/*.svg'
+      - '.github/workflows/profile-quality.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'profile/**/*.svg'
+      - 'profile/*.svg'
+      - '.github/workflows/profile-quality.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-profile:
+    name: Validate README assets
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Validate local README assets and SVG markup
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          import re
+          import sys
+          import xml.etree.ElementTree as ET
+
+          root = Path('.')
+          readme = (root / 'README.md').read_text(encoding='utf-8')
+          missing = []
+
+          # Check local image sources and HTML anchor targets used in README.
+          for value in re.findall(r'(?:src|href)=["\']([^"\']+)["\']', readme):
+              if value.startswith(('./', '../')):
+                  target = (root / value).resolve()
+                  if not target.exists():
+                      missing.append(value)
+
+          # Validate every committed SVG, including animated illustrations.
+          svg_files = sorted((root / 'profile').rglob('*.svg'))
+          invalid_svg = []
+          for path in svg_files:
+              try:
+                  ET.parse(path)
+              except ET.ParseError as exc:
+                  invalid_svg.append(f'{path}: {exc}')
+
+          if missing or invalid_svg:
+              if missing:
+                  print('Missing local README assets:')
+                  print('\n'.join(f'  - {item}' for item in missing))
+              if invalid_svg:
+                  print('Invalid SVG files:')
+                  print('\n'.join(f'  - {item}' for item in invalid_svg))
+              sys.exit(1)
+
+          print(f'Validated {len(svg_files)} SVG assets and all local README references.')
+          PY
