@@ -1,6 +1,6 @@
 <!-- ======================== HERO ======================== -->
 
-<img width="100%" src="./profile/header-v3.svg" alt="Sayam Mukherjee — animated profile header" />
+<img width="100%" src="./profile/animated-identity.svg" alt="Sayam Mukherjee — animated engineering identity panel" />
 
 <div align="center">
 
@@ -26,6 +26,8 @@
 ---
 
 ## 👋 About
+
+<img src="./profile/engineering-principles.svg" width="100%" alt="Build, measure, validate and improve — engineering principles" />
 
 I'm **Sayam Mukherjee**, a Computer Science undergraduate at **KIIT University**, pursuing **B.Tech in CSE (AI & ML)**. I enjoy engineering practical software: understanding a problem, choosing an appropriate technical approach, building a working solution and improving it through testing.
 
@@ -63,6 +65,10 @@ My areas of interest include **Artificial Intelligence, Machine Learning, Comput
 </table>
 
 ## 🚀 Selected Projects
+
+<div align="center">
+<img src="./profile/project-showcase-motion.svg" width="100%" alt="Animated selected engineering projects banner" />
+</div>
 
 <div align="center">
 <img src="./profile/rails/projects.svg" width="100%" alt="Animated projects divider" />
@@ -155,6 +161,10 @@ A focused selection of engineering work. Each project links directly to its sour
 ---
 
 ## 🧰 Technical Toolkit
+
+<div align="center">
+<img src="./profile/engineering-principles.svg" width="100%" alt="Engineering workflow animation" />
+</div>
 
 <div align="center">
 <img src="./profile/rails/stack.svg" width="100%" alt="Animated technology stack divider" />
