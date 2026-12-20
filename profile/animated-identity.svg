@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="t d">
+<title id="t">Sayam Mukherjee — engineering profile</title><desc id="d">Dark technical identity panel with animated cyan grid, scan line and orbiting nodes.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071521"/><stop offset="1" stop-color="#122b40"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#a5f3fc"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#24445a" stroke-width=".7" opacity=".55"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="998" height="208" rx="22" fill="url(#bg)" stroke="#31536a" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="206" rx="21" fill="url(#grid)"/>
+<path d="M-200 190L300 -30" stroke="#38bdf8" stroke-width="30" opacity=".035"><animate attributeName="transform" values="translate(0 0);translate(1100 0);translate(0 0)" dur="18s" repeatCount="indefinite"/></path>
+<text x="44" y="47" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">SOFTWARE ENGINEERING / AI &amp; ML</text>
+<text x="42" y="105" fill="#f2f8fc" font-family="Arial,sans-serif" font-size="42" font-weight="700">Sayam Mukherjee</text>
+<text x="45" y="139" fill="#b6cddd" font-family="Arial,sans-serif" font-size="16">Building intelligent systems. Engineering practical solutions.</text>
+<g transform="translate(45 171)" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.4">
+ <rect width="94" height="23" rx="11" fill="#16374d" stroke="#32627d"/><text x="47" y="15" fill="#bdeaff" text-anchor="middle">COMPUTER VISION</text>
+ <rect x="103" width="74" height="23" rx="11" fill="#16374d" stroke="#32627d"/><text x="140" y="15" fill="#bdeaff" text-anchor="middle">FULL STACK</text>
+ <rect x="186" width="58" height="23" rx="11" fill="#16374d" stroke="#32627d"/><text x="215" y="15" fill="#bdeaff" text-anchor="middle">AI / ML</text>
+</g>
+<g transform="translate(805 105)" fill="none" stroke="#4b91b5">
+ <circle r="65" stroke-dasharray="3 7" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/></circle>
+ <circle r="46" stroke="#2b5c78" stroke-dasharray="2 5"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/></circle>
+ <circle r="25" stroke="#7dd3fc" opacity=".7"><animate attributeName="r" values="22;28;22" dur="4s" repeatCount="indefinite"/></circle>
+ <circle cx="0" cy="-65" r="5" fill="#7dd3fc" stroke="none" filter="url(#glow)"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/></circle>
+ <circle cx="46" cy="0" r="4" fill="#a5f3fc" stroke="none"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/></circle>
+</g>
+<path d="M28 201H972" stroke="url(#line)" stroke-width="2" stroke-dasharray="180 820"><animate attributeName="stroke-dashoffset" values="0;-1000" dur="8s" repeatCount="indefinite"/></path>
+</svg>
