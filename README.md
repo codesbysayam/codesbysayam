@@ -440,11 +440,11 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 
 <a id="stats"></a>
 
-## 📊 GitHub Overview
+## 📊 GitHub Activity & Engineering Footprint
 
 <div align="center">
 
-<img src="./profile/rails/overview.svg" width="100%" alt="Animated motion rail: GitHub overview" />
+<img src="./profile/contribution-dashboard.svg" width="100%" alt="Animated GitHub activity dashboard header" />
 
 </div>
 
@@ -452,63 +452,55 @@ A perspective-led knowledge channel exploring technology and future trends, fina
 
 <table>
 <tr>
-<td align="center" valign="middle">
-<img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
+<td align="center" valign="middle" width="50%">
+<img src="./profile/stats.svg" width="100%" alt="Live GitHub profile statistics" />
 </td>
-<td align="center" valign="middle">
-<img src="./profile/top-langs.svg" height="165" alt="Most used programming languages" />
+<td align="center" valign="middle" width="50%">
+<img src="./profile/top-langs.svg" width="100%" alt="Most-used languages across public repositories" />
 </td>
 </tr>
 </table>
 
-<img src="./profile/streak.svg" width="100%" alt="Animated GitHub activity workflow" />
-
 </div>
 
----
-
-## 🏆 GitHub Achievements
+### Contribution History
 
 <div align="center">
 
-<img src="./profile/rails/trophies.svg" width="100%" alt="Animated motion rail: GitHub achievements" />
+<a href="https://github.com/codesbysayam?tab=contributions">
+<img src="./profile/activity-graph.svg" width="100%" alt="GitHub contribution activity graph, refreshed automatically" />
+</a>
+
+<sub>Live contribution history from GitHub · updated automatically by GitHub Actions</sub>
 
 </div>
 
-<div align="center">
-  <img src="./profile/trophy.svg" alt="GitHub Trophies" />
-</div>
-
----
-
-## 📈 Contribution Graph
+### Open-source Milestones
 
 <div align="center">
 
-<img src="./profile/rails/graph.svg" width="100%" alt="Animated motion rail: Contribution graph" />
+<img src="./profile/trophy.svg" width="100%" alt="GitHub achievement trophies" />
 
 </div>
 
-<div align="center">
-  <img width="100%" src="./profile/activity-graph.svg" alt="GitHub Contribution Activity Graph" />
-</div>
-
----
-
-## 🐍 Contribution Snake
+### Contribution Snake
 
 <div align="center">
 
-<img src="./profile/rails/snake.svg" width="100%" alt="Animated motion rail: Contribution snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake.svg" />
+  <img width="100%" alt="Animated snake following the actual GitHub contribution calendar" src="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake-dark.svg" />
-  </picture>
+
+<a href="https://github.com/codesbysayam?tab=contributions">VIEW FULL CONTRIBUTION HISTORY ↗</a>
+&nbsp;·&nbsp;
+<a href="https://github.com/codesbysayam?tab=repositories">EXPLORE PUBLIC REPOSITORIES ↗</a>
+
 </div>
 
 ---
