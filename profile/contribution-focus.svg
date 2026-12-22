@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="title desc">
+<title id="title">Contribution focus — commits, code review and pull requests</title>
+<desc id="desc">Commits are the dominant contribution direction at 100 percent, with small secondary indicators for code review at 5 percent and pull requests at 5 percent. Issues are not highlighted.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151c"/><stop offset="1" stop-color="#090d12"/></linearGradient>
+  <linearGradient id="main" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38d66b" stop-opacity=".28"/><stop offset=".45" stop-color="#4ade80"/><stop offset="1" stop-color="#86efac"/></linearGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1100" height="470" rx="24" fill="url(#bg)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#a8b3c2">
+  <text x="550" y="48" font-size="19" text-anchor="middle" letter-spacing=".4">Code review</text>
+  <text x="550" y="450" font-size="19" text-anchor="middle">Pull requests</text>
+  <text x="92" y="222" font-size="22" text-anchor="middle" fill="#e4edf5" font-weight="650">100%</text>
+  <text x="92" y="249" font-size="18" text-anchor="middle">Commits</text>
+  <text x="1012" y="239" font-size="18" text-anchor="middle" fill="#647181">Issues</text>
+</g>
+<!-- quiet axes -->
+<path d="M550 78V390 M150 235H950" stroke="#26343d" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M550 78V390 M150 235H950" stroke="#31443a" stroke-width="1" opacity=".65"/>
+<!-- dominant commit direction -->
+<path d="M550 235H150" stroke="#2b9e52" stroke-width="15" stroke-linecap="round" opacity=".18" filter="url(#glow)"/>
+<path d="M550 235H150" stroke="url(#main)" stroke-width="6" stroke-linecap="round" filter="url(#soft)"/>
+<circle cx="150" cy="235" r="10" fill="#eafff0" stroke="#4ade80" stroke-width="4" filter="url(#glow)"/>
+<!-- small secondary contributions -->
+<path d="M550 235V208" stroke="#4ade80" stroke-width="5" stroke-linecap="round" opacity=".9" filter="url(#soft)"/>
+<path d="M550 235V262" stroke="#4ade80" stroke-width="5" stroke-linecap="round" opacity=".9" filter="url(#soft)"/>
+<circle cx="550" cy="208" r="4" fill="#bbf7d0"/>
+<circle cx="550" cy="262" r="4" fill="#bbf7d0"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#86efac">
+  <text x="575" y="211">5%</text>
+  <text x="575" y="267">5%</text>
+</g>
+<circle cx="550" cy="235" r="5" fill="#4ade80" filter="url(#glow)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#748394" font-size="11" letter-spacing="1.5">
+  <text x="150" y="292" text-anchor="middle">PRIMARY FOCUS</text>
+  <text x="550" y="116" text-anchor="middle">LIGHT CONTRIBUTION</text>
+  <text x="550" y="352" text-anchor="middle">LIGHT CONTRIBUTION</text>
+</g>
+</svg>
