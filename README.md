@@ -140,6 +140,8 @@ In-Context Learning · Recurrent Memory · Experimentation
   <br/><br/>
   <a href="https://github.com/codesbysayam?tab=contributions"><img src="./profile/activity-graph.svg" width="100%" alt="GitHub contribution activity graph" /></a>
   <br/>
+  <img src="./profile/contribution-focus.svg" width="100%" alt="Contribution focus: 100% commits with light code review and pull request activity" />
+  <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake.svg" />
