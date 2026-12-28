@@ -28,8 +28,8 @@
 <circle cx="550" cy="208" r="4" fill="#bbf7d0"/>
 <circle cx="550" cy="262" r="4" fill="#bbf7d0"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#86efac">
-  <text x="575" y="211">ACTIVE</text>
-  <text x="575" y="267">ACTIVE</text>
+  <text x="575" y="211">DEVELOPING</text>
+  <text x="575" y="267">GROWING</text>
 </g>
 <circle cx="550" cy="235" r="5" fill="#4ade80" filter="url(#glow)"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#748394" font-size="11" letter-spacing="1.5">
