@@ -61,6 +61,6 @@
 <text x="385" y="314" fill="#b7c9d8" font-family="Arial,sans-serif" font-size="12">District representation · 2019</text>
 <path d="M650 310H700" stroke="#3b82f6" stroke-width="2"/>
 <circle cx="650" cy="310" r="3" fill="#7dd3fc"/><circle cx="700" cy="310" r="3" fill="#7dd3fc"/>
-<text x="720" y="314" fill="#b7c9d8" font-family="Arial,sans-serif" font-size="12">Finals / Top 15 · 2021</text>
+<text x="720" y="314" fill="#b7c9d8" font-family="Arial,sans-serif" font-size="12">School finalist · 2021</text>
 <rect x="2" y="2" width="996" height="326" rx="20" fill="none" stroke="url(#cyan)" stroke-width="1.2" opacity=".55" class="edge"/>
 </svg>
