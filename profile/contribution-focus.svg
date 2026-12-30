@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="title desc">
 <title id="title">Contribution focus — commits, code review and pull requests</title>
-<desc id="desc">Commits are the dominant contribution direction at 100 percent, with small secondary indicators for code review at 5 percent and pull requests at 5 percent. Issues are not highlighted.</desc>
+<desc id="desc">Commits are the primary contribution activity. Code review and pull requests are shown as supporting areas of continued growth. This is a qualitative focus illustration, not a live percentage chart.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151c"/><stop offset="1" stop-color="#090d12"/></linearGradient>
   <linearGradient id="main" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38d66b" stop-opacity=".28"/><stop offset=".45" stop-color="#4ade80"/><stop offset="1" stop-color="#86efac"/></linearGradient>
@@ -11,7 +11,7 @@
 <g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#a8b3c2">
   <text x="550" y="48" font-size="19" text-anchor="middle" letter-spacing=".4">Code review</text>
   <text x="550" y="450" font-size="19" text-anchor="middle">Pull requests</text>
-  <text x="92" y="222" font-size="22" text-anchor="middle" fill="#e4edf5" font-weight="650">100%</text>
+  <text x="92" y="222" font-size="22" text-anchor="middle" fill="#e4edf5" font-weight="650">CORE</text>
   <text x="92" y="249" font-size="18" text-anchor="middle">Commits</text>
   <text x="1012" y="239" font-size="18" text-anchor="middle" fill="#647181">Issues</text>
 </g>
@@ -28,13 +28,13 @@
 <circle cx="550" cy="208" r="4" fill="#bbf7d0"/>
 <circle cx="550" cy="262" r="4" fill="#bbf7d0"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#86efac">
-  <text x="575" y="211">5%</text>
-  <text x="575" y="267">5%</text>
+  <text x="575" y="211">DEVELOPING</text>
+  <text x="575" y="267">GROWING</text>
 </g>
 <circle cx="550" cy="235" r="5" fill="#4ade80" filter="url(#glow)"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#748394" font-size="11" letter-spacing="1.5">
-  <text x="150" y="292" text-anchor="middle">PRIMARY FOCUS</text>
-  <text x="550" y="116" text-anchor="middle">LIGHT CONTRIBUTION</text>
-  <text x="550" y="352" text-anchor="middle">LIGHT CONTRIBUTION</text>
+  <text x="150" y="292" text-anchor="middle">PRIMARY ACTIVITY</text>
+  <text x="550" y="116" text-anchor="middle">SUPPORTING ACTIVITY</text>
+  <text x="550" y="352" text-anchor="middle">GROWING ACTIVITY</text>
 </g>
 </svg>

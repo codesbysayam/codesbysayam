@@ -110,7 +110,7 @@ In-Context Learning · Recurrent Memory · Experimentation
 
 | Qualification | Institution | Result |
 |---|---|---:|
-| **B.Tech · CSE (AI &amp; ML)** · 2nd year, 4th semester | KIIT University · Expected 2029 | **9.06 / 10** first-year CGPA |
+| **B.Tech · CSE (AI &amp; ML)** · 2nd year, 4th semester | KIIT University · Expected 2029 | **8.71 / 10** current CGPA |
 | **CBSE Class 12** · 2024–25 | Science with Mathematics and Biology | **86.2%** |
 | **CBSE Class 10** · 2022–23 | Aditya Birla Vani Bharati | **92.6%** |
 
@@ -120,9 +120,9 @@ In-Context Learning · Recurrent Memory · Experimentation
   <img src="./profile/achievements.svg" width="100%" alt="Competition, innovation and sports milestones" />
 </div>
 
-- **DataForge 2026 · KDAG, IIT Kharagpur** — Finalist.
-- **Technex 2026 · IIT BHU** — Finalist.
-- **Toycathon 2021** — National-level finals; Top 15.
+- **DataForge 2026 · KDAG, IIT Kharagpur** — Pathway Track (Explain the Frontier); Team Algnite.
+- **Technex 2026 · IIT BHU** — Team participation.
+- **Toycathon 2021** — School finalist representation.
 - **Smart India Hackathon 2026** — Software track; Team Algnite.
 - **Table Tennis** — Began playing in 2013; represented at district level in 2019.
 
@@ -140,7 +140,7 @@ In-Context Learning · Recurrent Memory · Experimentation
   <br/><br/>
   <a href="https://github.com/codesbysayam?tab=contributions"><img src="./profile/activity-graph.svg" width="100%" alt="GitHub contribution activity graph" /></a>
   <br/>
-  <img src="./profile/contribution-focus.svg" width="100%" alt="Contribution focus: 100% commits with light code review and pull request activity" />
+  <img src="./profile/contribution-focus.svg" width="100%" alt="Contribution focus across commits, code review and pull requests" />
   <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codesbysayam/codesbysayam/output/github-snake-dark.svg" />
